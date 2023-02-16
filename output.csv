@@ -1,0 +1,3 @@
+file,unroll_factor,time
+s10_16384_mul_4-unroll1.c,1,5038.0
+s10_16384_mul_4-unroll10.c,10,5291.0
