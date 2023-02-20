@@ -19,7 +19,7 @@ with open(output_file, 'w', newline='') as f:
     writer.writerow(['file', 'unroll_factor', 'time'])
 
 # iterate over the C files in the data folder with a progress bar
-for filename in tqdm(os.listdir(data_folder)):
+for filename in tqdm(os.listdir(data_folder), desc='Compiling and Running C files'):
     if filename.endswith('.c'):
         # extract the unroll factor from the filename
         match = re.search(r'unroll(\d+)', filename)
@@ -31,13 +31,20 @@ for filename in tqdm(os.listdir(data_folder)):
         command = f'clang -O0 {source_file} -o {binary_file}'
 
         # compile the C file using Clang with -O0
-        subprocess.run(command, shell=True, check=True)
+        try:
+            subprocess.run(command, shell=True, check=True, capture_output=True)
+        except TypeError:
+            subprocess.run(command, shell=True, check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
 
         # run the binary and capture the execution time
         start_time = float('inf')
         for i in range(5):
-            result = subprocess.run(binary_file, capture_output=True)
-            output = result.stdout.decode().strip()
+            try:
+                result = subprocess.run(binary_file, capture_output=True)
+                output = result.stdout.decode().strip()
+            except TypeError:
+                result = subprocess.run(binary_file, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                output = result.stdout.decode().strip()
             if result.returncode == 0 and output.isdigit():
                 time = float(output)
                 start_time = min(start_time, time)
@@ -50,4 +57,3 @@ for filename in tqdm(os.listdir(data_folder)):
 
         # remove the binary file
         os.remove(binary_file)
-
