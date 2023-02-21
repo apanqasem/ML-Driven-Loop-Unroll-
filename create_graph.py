@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 # Read the CSV file into a pandas DataFrame
-df = pd.read_csv('results.csv')
+df = pd.read_csv('output.csv')
 
 # Create a dictionary to store the groups of files
 groups = {}
