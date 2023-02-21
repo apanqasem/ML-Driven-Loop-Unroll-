@@ -25,6 +25,7 @@ for i, row in df.iterrows():
 
 # Loop through the groups and create a scatter plot for each group
 for group_name, group_data in groups.items():
+    print(group_name)
     # Get the lowest point
     lowest_point_index = group_data['y'].index(min(group_data['y']))
 
