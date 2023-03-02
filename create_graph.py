@@ -28,14 +28,27 @@ for group_name, group_data in groups.items():
     print(group_name)
     # Get the lowest point
     lowest_point_index = group_data['y'].index(min(group_data['y']))
+    min_time = group_data['y'][lowest_point_index]
 
     # Create the scatter plot
-    plt.scatter(group_data['x'], group_data['y'])
-    plt.scatter(group_data['x'][lowest_point_index], group_data['y'][lowest_point_index], c='red')
+    for i in range(len(group_data['x'])):
+        if group_data['x'][i] == 0:
+            plt.scatter(group_data['x'][i], group_data['y'][i], c='red')
+        elif i == lowest_point_index:
+            plt.scatter(group_data['x'][i], group_data['y'][i], c='green')
+        else:
+            plt.scatter(group_data['x'][i], group_data['y'][i], c='black')
+
     plt.text(group_data['x'][lowest_point_index], group_data['y'][lowest_point_index], str(group_data['x'][lowest_point_index]))
     plt.title(group_name)
     plt.xlabel('Unroll Factor')
-    plt.ylabel('Time')
-    plt.savefig(f"{group_name}.png")
+    plt.ylabel('Time(ms)')
+
+    # Calculate speedup
+    unroll0_time = group_data['y'][group_data['x'].index(0)]
+    speedup = unroll0_time / min_time
+    plt.text(max(group_data['x']), max(group_data['y']), f"Speedup: {speedup:.2f}", ha='right', va='top')
+
+    plt.savefig(f"./figures/{group_name}.png")
     plt.clf()
 
