@@ -1,0 +1,12 @@
+- heuristic search
+  - eval(sample, opt)
+  - hill-climb, greedy, beam-search, bruteforce
+
+Run Twice (max, min)
+** search for library
+random (unroll, thread_count, opt) - 6144
+20,000
+
+replace **die** with **dse**
+
+multi-ARM bandit
