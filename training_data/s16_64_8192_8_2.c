@@ -29,7 +29,7 @@ int G[64][8192];
 int G2[64+8][8192];
 
 __attribute__((noinline))
-void example14(int in[][8192], int coeff[][8192], int *result) {
+void example(int in[][8192], int coeff[][8192], int *result) {
   int k,j,i=0;
   for (k = 0; k < 8; k++) {
     int sum = 0;
@@ -45,6 +45,6 @@ int main(int argc,char* argv[]){
   init_memory(&ia[0], &ia[8]);
   init_memory(&G[0][0], &G[0][8192]);
   init_memory(&G2[0][0],&G2[0][8192]);
-  BENCH("Example14",  example14(G2,G,ia), 512, digest_memory(&ia[0], &ia[8]));
+  BENCH("Example14", example(G2,G,ia), 1024, digest_memory(&ia[0], &ia[8]));
   return 0;
 }

@@ -26,7 +26,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 int G[512][128];
 __attribute__((noinline))
-void example8 (int z) {
+void example (int z) {
    int i,j;
 
    /* feature: support for multidimensional arrays  */
@@ -44,7 +44,7 @@ void example8 (int z) {
 
 int main(int argc,char* argv[]){
   init_memory(&G[0][0], &G[0][128]);
-  BENCH("Example8",   example8(8), 16384, digest_memory(&G[0][0], &G[0][128]));
+  BENCH("Example8", example(8), 1024, digest_memory(&G[0][0], &G[0][128]));
  
   return 0;
 }

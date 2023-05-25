@@ -32,7 +32,7 @@ int   out2[8192] ALIGNED16;
 int   out3[8192] ALIGNED16;
 
 __attribute__((noinline))
-void example10b(short *__restrict__ sa, short *__restrict__ sb, short *__restrict__ sc, int* __restrict__ out1, int* __restrict__ out2, int* __restrict__ out3) {
+void example(short *__restrict__ sa, short *__restrict__ sb, short *__restrict__ sc, int* __restrict__ out1, int* __restrict__ out2, int* __restrict__ out3) {
   int i;
   for (i = 0; i < 8192; i+=2) {
     out1[i] = (int) sa[i];
@@ -47,7 +47,7 @@ int main(int argc,char* argv[]){
   init_memory(&sa[0], &sa[8192]);
   init_memory(&sb[0], &sb[8192]);
   init_memory(&sc[0], &sc[8192]);
-  BENCH("Example10b", example10b(sa,sb,sc,out1,out2,out3), Mi*4/8192*512, digest_memory(&out1[0], &out1[8192])+digest_memory(&out2[0], &out2[8192])+digest_memory(&out3[0], &out3[8192]));
+  BENCH("Example10b", example(sa,sb,sc,out1,out2,out3), 1024, digest_memory(&out1[0], &out1[8192])+digest_memory(&out2[0], &out2[8192])+digest_memory(&out3[0], &out3[8192]));
  
   return 0;
 }

@@ -27,7 +27,7 @@ unsigned short usa[2048];
 unsigned int   ua[2048];
 
 __attribute__((noinline))
-void example23 (unsigned short *i1, unsigned int *out)
+void example (unsigned short *i1, unsigned int *out)
 {
   int i;
 
@@ -37,6 +37,6 @@ void example23 (unsigned short *i1, unsigned int *out)
 
 int main(int argc,char* argv[]){
   init_memory(&ua[0], &ua[2048]);
-      BENCH("Example23",  example23(usa,ua), Mi*8/2048*512, digest_memory(&usa[0], &usa[2048]));
+      BENCH("Example23", example(usa,ua), 1024, digest_memory(&usa[0], &usa[2048]));
   return 0;
 }

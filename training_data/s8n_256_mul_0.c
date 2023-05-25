@@ -28,7 +28,7 @@ int a[256] ALIGNED16;
 int b[256] ALIGNED16;
 
 __attribute__((noinline))
-void  example7 (int x) {
+void  example (int x) {
    int i;
 
    /* feature: support for read accesses with an unknown misalignment  */
@@ -41,6 +41,6 @@ int main(int argc,char* argv[]){
   init_memory(&a[0], &a[256]);
   init_memory(&b[0], &b[256]);
  
-  BENCH("Example7",   example7(4), Mi/256*512, digest_memory(&a[0], &a[256]));
+  BENCH("Example7", example(4), 1024, digest_memory(&a[0], &a[256]));
   return 0;
 }

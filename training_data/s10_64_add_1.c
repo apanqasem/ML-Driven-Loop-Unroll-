@@ -28,7 +28,7 @@ unsigned int in1[64];
 unsigned int in2[64];
 
 __attribute__((noinline))
-void example9 (unsigned *ret) {
+void example (unsigned *ret) {
   int i;
 
   /* feature: support summation reduction.
@@ -45,7 +45,7 @@ int main(int argc,char* argv[]){
   unsigned dummy = 0;
   init_memory(&in1[0], &in1[64]);
   init_memory(&in2[0], &in2[64]);
-  BENCH("Example9",   example9(&dummy), Mi*4/64*512, dummy);
+  BENCH("Example9", example(&dummy), 1024, dummy);
  
   return 0;
 }

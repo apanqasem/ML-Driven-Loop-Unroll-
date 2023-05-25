@@ -29,7 +29,7 @@ int A[4096][128];
 int B[4096][128];
 
 __attribute__((noinline))
-void example13(int A[][128], int B[][128], int *out) {
+void example(int A[][128], int B[][128], int *out) {
   int i,j;
   for (i = 0; i < 4096; i++) {
     int sub = 0;
@@ -43,6 +43,6 @@ int main(int argc,char* argv[]){
   init_memory(&ia[0], &ia[128]);
   init_memory(&A[0][0], &A[0][128]);
   init_memory(&B[0][0],&B[0][128]);
-  BENCH("Example13",  example13(A,B,ia), 4096, digest_memory(&ia[0], &ia[128]));
+  BENCH("Example13", example(A,B,ia), 1024, digest_memory(&ia[0], &ia[128]));
   return 0;
 }

@@ -28,7 +28,7 @@ short in[512];
 int   result[512] ALIGNED16;
 
 __attribute__((noinline))
-void example10b(short *__restrict__ in, int* __restrict__ result) {
+void example(short *__restrict__ in, int* __restrict__ result) {
   int i;
   for (i = 0; i < 512; i+=2) {
     result[i] = (int) in[i];
@@ -37,7 +37,7 @@ void example10b(short *__restrict__ in, int* __restrict__ result) {
 int main(int argc,char* argv[]){
   init_memory(&result[0], &result[512]);
   init_memory(&in[0], &in[512]);
-  BENCH("Example10b", example10b(in,result), Mi*4/512*512, digest_memory(&result[0], &result[512]));
+  BENCH("Example10b", example(in,result), 1024, digest_memory(&result[0], &result[512]));
  
   return 0;
 }

@@ -27,7 +27,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 int   ia[256] ALIGNED16;
 
 __attribute__((noinline))
-void example21(int *input, int n) {
+void example(int *input, int n) {
   int i, sum = 0;
 
   for (i = n-1; i >= 0; i--)
@@ -39,6 +39,6 @@ void example21(int *input, int n) {
 
 int main(int argc,char* argv[]){
   init_memory(&ia[0], &ia[256]);
-  BENCH("Example21",  example21(ia, 256), Mi*4/256*512, digest_memory(&ia[0], &ia[256]));
+  BENCH("Example21", example(ia, 256), 1024, digest_memory(&ia[0], &ia[256]));
   return 0;
 }

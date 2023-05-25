@@ -29,7 +29,7 @@ int op1[256][512];
 int op2[256][512];
 
 __attribute__((noinline))
-void example13(int op1[][512], int op2[][512], int *out) {
+void example(int op1[][512], int op2[][512], int *out) {
   int i,j;
   for (i = 0; i < 256; i++) {
     int sum_sub = 0;
@@ -43,6 +43,6 @@ int main(int argc,char* argv[]){
   init_memory(&ia[0], &ia[512]);
   init_memory(&op1[0][0], &op1[0][512]);
   init_memory(&op2[0][0],&op2[0][512]);
-  BENCH("Example13",  example13(op1,op2,ia), 16384, digest_memory(&ia[0], &ia[512]));
+  BENCH("Example13", example(op1,op2,ia), 1024, digest_memory(&ia[0], &ia[512]));
   return 0;
 }

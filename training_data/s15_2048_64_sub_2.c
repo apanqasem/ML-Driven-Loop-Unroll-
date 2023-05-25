@@ -29,7 +29,7 @@ int in1[2048][64];
 int in2[2048][64];
 
 __attribute__((noinline))
-void example13(int in1[][64], int in2[][64], int *out) {
+void example(int in1[][64], int in2[][64], int *out) {
   int i,j;
   for (i = 0; i < 2048; i++) {
     int output = 0;
@@ -43,6 +43,6 @@ int main(int argc,char* argv[]){
   init_memory(&ia[0], &ia[64]);
   init_memory(&in1[0][0], &in1[0][64]);
   init_memory(&in2[0][0],&in2[0][64]);
-  BENCH("Example13",  example13(in1,in2,ia), 16384, digest_memory(&ia[0], &ia[64]));
+  BENCH("Example13", example(in1,in2,ia), 1024, digest_memory(&ia[0], &ia[64]));
   return 0;
 }

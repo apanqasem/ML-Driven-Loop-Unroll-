@@ -29,7 +29,7 @@ int in1[4096] ALIGNED16;
 int in2[4096] ALIGNED16;
 
 __attribute__((noinline))
-void example4b () {
+void example () {
    int i;
 
    /* feature: support for read accesses with a compile time known misalignment  */
@@ -44,7 +44,7 @@ int main(int argc,char* argv[]){
   init_memory(&in1[0], &in1[4096]);
   init_memory(&in2[0], &in2[4096]);
  
-  BENCH("Example4b",  example4b(), Mi*2/4096*512, digest_memory(&result[0], &result[4096]));
+  BENCH("Example4b", example(), 1024, digest_memory(&result[0], &result[4096]));
   
   return 0;
 }

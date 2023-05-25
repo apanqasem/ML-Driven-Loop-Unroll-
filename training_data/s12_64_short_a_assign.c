@@ -28,7 +28,7 @@ short short_a[64];
 int   assign[64] ALIGNED16;
 
 __attribute__((noinline))
-void example10b(short *__restrict__ short_a, int* __restrict__ assign) {
+void example(short *__restrict__ short_a, int* __restrict__ assign) {
   int i;
   for (i = 0; i < 64; i++) {
     assign[i] = (int) short_a[i];
@@ -37,7 +37,7 @@ void example10b(short *__restrict__ short_a, int* __restrict__ assign) {
 int main(int argc,char* argv[]){
   init_memory(&assign[0], &assign[64]);
   init_memory(&short_a[0], &short_a[64]);
-  BENCH("Example10b", example10b(short_a,assign), Mi*4/64*512, digest_memory(&assign[0], &assign[64]));
+  BENCH("Example10b", example(short_a,assign), 1024, digest_memory(&assign[0], &assign[64]));
  
   return 0;
 }

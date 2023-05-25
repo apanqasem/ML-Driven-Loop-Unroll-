@@ -26,7 +26,7 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #include "header.h"
 int b[64] ALIGNED16;
 __attribute__((noinline))
-void example2a (int x) {
+void example (int x) {
    int i;
 
    /* feature: support for unknown loop bound  */
@@ -41,7 +41,7 @@ b[i+3]=-x;
 int main(int argc,char* argv[]){
  
   init_memory(&b[0], &b[64]);
-  BENCH("Example2a",  example2a(2), Mi*4/64*512, digest_memory(&b[0], &b[64]));
+  BENCH("Example2a", example(2), 1024, digest_memory(&b[0], &b[64]));
   
   return 0;
 }

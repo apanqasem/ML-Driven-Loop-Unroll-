@@ -29,7 +29,7 @@ int G[256][1024];
 int G2[256+4][1024];
 
 __attribute__((noinline))
-void example14(int mat1[][1024], int mat2[][1024], int *out) {
+void example(int mat1[][1024], int mat2[][1024], int *out) {
   int k,j,i=0;
   for (k = 0; k < 4; k++) {
     int sum = 0;
@@ -45,6 +45,6 @@ int main(int argc,char* argv[]){
   init_memory(&ia[0], &ia[4]);
   init_memory(&G[0][0], &G[0][1024]);
   init_memory(&G2[0][0],&G2[0][1024]);
-  BENCH("Example14",  example14(G2,G,ia), 2048, digest_memory(&ia[0], &ia[4]));
+  BENCH("Example14", example(G2,G,ia), 1024, digest_memory(&ia[0], &ia[4]));
   return 0;
 }

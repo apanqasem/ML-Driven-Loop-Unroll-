@@ -28,7 +28,7 @@ int out[512] ALIGNED16;
 int in1[512] ALIGNED16;
 int in2[512] ALIGNED16;
 __attribute__((noinline))
-void example1 () {
+void example () {
   int i;
 
   for (i=0; i<512; i++){
@@ -40,7 +40,7 @@ int main(int argc,char* argv[]){
   init_memory(&out[0], &out[512]);
   init_memory(&in1[0], &in1[512]);
   init_memory(&in2[0], &in2[512]);
-  BENCH("Example1",   example1(), Mi*4/512*256, digest_memory(&out[0], &out[512]));
+  BENCH("Example1", example(), 1024, digest_memory(&out[0], &out[512]));
   
   
   return 0;

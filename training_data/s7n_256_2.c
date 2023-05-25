@@ -28,7 +28,7 @@ int input[256] ALIGNED16;
 int output[256] ALIGNED16;
 
 __attribute__((noinline))
-void example4c (){
+void example (){
    int i;
     const int MAX = 4;
    /* feature: support for if-conversion  */
@@ -42,7 +42,7 @@ void example4c (){
 int main(int argc,char* argv[]){
   init_memory(&input[0], &input[256]);
   init_memory(&output[0], &output[256]);
-  BENCH("Example4c",  example4c(), Mi*4/256*512, digest_memory(&output[0], &output[256]));
+  BENCH("Example4c", example(), 1024, digest_memory(&output[0], &output[256]));
  
   
   return 0;
