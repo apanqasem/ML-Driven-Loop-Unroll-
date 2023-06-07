@@ -1,1233 +1,1083 @@
 {
     "adjacent_scores": [
         {
-            "adjacent_score": 0.4540535425557586,
-            "feature": "l2_cache_req_stat.ls_rd_blk_cs",
-            "score": 0.44238543096760763
-        },
-        {
-            "adjacent_score": 0.44238543096760763,
-            "feature": "ls_ret_cpuid",
-            "score": 0.440685494785932
-        },
-        {
-            "adjacent_score": 0.440685494785932,
-            "feature": "ls_locks.spec_lock_lo_spec",
-            "score": 0.4151774277638194
-        },
-        {
-            "adjacent_score": 0.4151774277638194,
-            "feature": "ls_stlf",
-            "score": 0.3834535513047941
-        },
-        {
-            "adjacent_score": 0.3834535513047941,
-            "feature": "de_dis_dispatch_token_stalls0.alsq3_0_token_stall",
-            "score": 0.37564281145550016
-        },
-        {
-            "adjacent_score": 0.37564281145550016,
-            "feature": "ic_fetch_stall.ic_stall_back_pressure",
-            "score": 0.37328429680154596
-        },
-        {
-            "adjacent_score": 0.37328429680154596,
-            "feature": "ls_hw_pf_dc_fill.ls_mabresp_lcl_cache",
-            "score": 0.3715351114585328
-        },
-        {
-            "adjacent_score": 0.3715351114585328,
-            "feature": "ls_pref_instr_disp.prefetch_w",
-            "score": 0.3685788946643269
-        },
-        {
-            "adjacent_score": 0.3685788946643269,
-            "feature": "all_tlbs_flushed",
-            "score": 0.3612362982129671
-        },
-        {
-            "adjacent_score": 0.3612362982129671,
-            "feature": "l2_cache_req_stat.ls_rd_blk_x",
-            "score": 0.3597357856918175
-        },
-        {
-            "adjacent_score": 0.3597357856918175,
-            "feature": "l2_fill_pending.l2_fill_busy",
-            "score": 0.35866390940535897
-        },
-        {
-            "adjacent_score": 0.35866390940535897,
-            "feature": "bp_l1_tlb_miss_l2_tlb_miss",
-            "score": 0.35833631318352355
-        },
-        {
-            "adjacent_score": 0.35833631318352355,
-            "feature": "ls_inef_sw_pref.data_pipe_sw_pf_dc_hit",
-            "score": 0.3572681798933415
-        },
-        {
-            "adjacent_score": 0.3572681798933415,
-            "feature": "ls_pref_instr_disp",
-            "score": 0.3537627951415798
-        },
-        {
-            "adjacent_score": 0.3537627951415798,
-            "feature": "ex_div_count",
-            "score": 0.352479178045602
-        },
-        {
-            "adjacent_score": 0.352479178045602,
-            "feature": "cpu-clock",
-            "score": 0.3515443526830966
-        },
-        {
-            "adjacent_score": 0.3515443526830966,
-            "feature": "stalled-cycles-frontend",
-            "score": 0.34658243795262855
-        },
-        {
-            "adjacent_score": 0.34658243795262855,
-            "feature": "l2_dtlb_misses",
-            "score": 0.3458198223813316
-        },
-        {
-            "adjacent_score": 0.3458198223813316,
-            "feature": "ls_tablewalker.dc_type0",
-            "score": 0.34579461488079133
-        },
-        {
-            "adjacent_score": 0.34579461488079133,
-            "feature": "l2_pf_hit_l2",
-            "score": 0.3441138279717868
-        },
-        {
-            "adjacent_score": 0.3441138279717868,
-            "feature": "fp_ret_sse_avx_ops.mult_flops",
-            "score": 0.3407171719375075
-        },
-        {
-            "adjacent_score": 0.3407171719375075,
-            "feature": "ls_dispatch.ld_dispatch",
-            "score": 0.33726628707974315
-        },
-        {
-            "adjacent_score": 0.33726628707974315,
-            "feature": "ls_tablewalker.dside",
-            "score": 0.33700365613882344
-        },
-        {
-            "adjacent_score": 0.33700365613882344,
-            "feature": "ls_sw_pf_dc_fill.ls_mabresp_lcl_dram",
-            "score": 0.33668320876987323
-        },
-        {
-            "adjacent_score": 0.33668320876987323,
-            "feature": "fp_num_mov_elim_scal_op.sse_mov_ops_elim",
-            "score": 0.3365643653617436
-        },
-        {
-            "adjacent_score": 0.3365643653617436,
-            "feature": "de_dis_dispatch_token_stalls1.load_queue_token_stall",
-            "score": 0.3365177611894956
-        },
-        {
-            "adjacent_score": 0.3365177611894956,
-            "feature": "dTLB-load-misses",
-            "score": 0.33611079899596596
-        },
-        {
-            "adjacent_score": 0.33611079899596596,
-            "feature": "l2_latency.l2_cycles_waiting_on_fills",
-            "score": 0.335369818990662
-        },
-        {
-            "adjacent_score": 0.335369818990662,
-            "feature": "bp_l1_btb_correct",
-            "score": 0.33360597830039573
-        },
-        {
-            "adjacent_score": 0.33360597830039573,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss",
-            "score": 0.33303228718195665
-        },
-        {
-            "adjacent_score": 0.33303228718195665,
-            "feature": "ls_tablewalker.iside",
-            "score": 0.33286618271406354
-        },
-        {
-            "adjacent_score": 0.33286618271406354,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_2m_l2_hit",
-            "score": 0.3303722392938768
-        },
-        {
-            "adjacent_score": 0.3303722392938768,
-            "feature": "fp_num_mov_elim_scal_op.sse_mov_ops",
-            "score": 0.3301379009447949
-        },
-        {
-            "adjacent_score": 0.3301379009447949,
-            "feature": "l2_cache_req_stat.ls_rd_blk_c",
-            "score": 0.3257262724542018
-        },
-        {
-            "adjacent_score": 0.3257262724542018,
-            "feature": "fpu_pipe_assignment.total2",
-            "score": 0.32497728546798577
-        },
-        {
-            "adjacent_score": 0.32497728546798577,
-            "feature": "l2_itlb_misses",
-            "score": 0.32416552311227154
-        },
-        {
-            "adjacent_score": 0.32416552311227154,
-            "feature": "de_dis_dispatch_token_stalls0.alsq1_token_stall",
-            "score": 0.3222681796594391
-        },
-        {
-            "adjacent_score": 0.3222681796594391,
-            "feature": "bp_l1_tlb_fetch_hit.if4k",
-            "score": 0.3216442816734668
-        },
-        {
-            "adjacent_score": 0.3216442816734668,
+            "adjacent_score": 1.4840223497836136,
             "feature": "L1-dcache-loads",
-            "score": 0.3168032592395469
+            "score": 1.4428965622836825
         },
         {
-            "adjacent_score": 0.3168032592395469,
-            "feature": "fp_ret_sse_avx_ops.all",
-            "score": 0.31537277919293505
-        },
-        {
-            "adjacent_score": 0.31537277919293505,
-            "feature": "ls_int_taken",
-            "score": 0.3152014121675113
-        },
-        {
-            "adjacent_score": 0.3152014121675113,
-            "feature": "ls_bad_status2.stli_other",
-            "score": 0.31440550380360666
-        },
-        {
-            "adjacent_score": 0.31440550380360666,
-            "feature": "fp_num_mov_elim_scal_op.opt_potential",
-            "score": 0.3142579080794903
-        },
-        {
-            "adjacent_score": 0.3142579080794903,
-            "feature": "task-clock",
-            "score": 0.31056741921341935
-        },
-        {
-            "adjacent_score": 0.31056741921341935,
-            "feature": "fpu_pipe_assignment.total",
-            "score": 0.31006884064446627
-        },
-        {
-            "adjacent_score": 0.31006884064446627,
-            "feature": "bp_snp_re_sync",
-            "score": 0.3095273385417405
-        },
-        {
-            "adjacent_score": 0.3095273385417405,
-            "feature": "ls_l1_d_tlb_miss.all",
-            "score": 0.3083342825705917
-        },
-        {
-            "adjacent_score": 0.3083342825705917,
-            "feature": "bp_l1_tlb_miss_l2_tlb_miss.if4k",
-            "score": 0.30502715077065057
-        },
-        {
-            "adjacent_score": 0.30502715077065057,
-            "feature": "ex_ret_brn_tkn",
-            "score": 0.30243376138855593
-        },
-        {
-            "adjacent_score": 0.30243376138855593,
-            "feature": "ls_misal_accesses",
-            "score": 0.3020079108342655
-        },
-        {
-            "adjacent_score": 0.3020079108342655,
-            "feature": "bp_dyn_ind_pred",
-            "score": 0.3011766041346622
-        },
-        {
-            "adjacent_score": 0.3011766041346622,
-            "feature": "duration_time",
-            "score": 0.30081464929607815
-        },
-        {
-            "adjacent_score": 0.30081464929607815,
-            "feature": "ls_sw_pf_dc_fill.ls_mabresp_lcl_l2",
-            "score": 0.29767511229628596
-        },
-        {
-            "adjacent_score": 0.29767511229628596,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_hit",
-            "score": 0.297510235027179
-        },
-        {
-            "adjacent_score": 0.297510235027179,
-            "feature": "ls_mab_alloc.stores",
-            "score": 0.2967616143903635
-        },
-        {
-            "adjacent_score": 0.2967616143903635,
-            "feature": "de_dis_uops_from_decoder.decoder_dispatched",
-            "score": 0.29543658059889655
-        },
-        {
-            "adjacent_score": 0.29543658059889655,
-            "feature": "fp_num_mov_elim_scal_op.optimized",
-            "score": 0.29456685557511086
-        },
-        {
-            "adjacent_score": 0.29456685557511086,
-            "feature": "page-faults",
-            "score": 0.29445461882688617
-        },
-        {
-            "adjacent_score": 0.29445461882688617,
-            "feature": "ic_fw32_miss",
-            "score": 0.29401799231343295
-        },
-        {
-            "adjacent_score": 0.29401799231343295,
-            "feature": "major-faults",
-            "score": 0.29368631165230674
-        },
-        {
-            "adjacent_score": 0.29368631165230674,
-            "feature": "branch-loads",
-            "score": 0.29140416679678083
-        },
-        {
-            "adjacent_score": 0.29140416679678083,
-            "feature": "msr/irperf/",
-            "score": 0.28995415026125926
-        },
-        {
-            "adjacent_score": 0.28995415026125926,
-            "feature": "context-switches",
-            "score": 0.2887416012760835
-        },
-        {
-            "adjacent_score": 0.2887416012760835,
-            "feature": "ls_tablewalker.ic_type0",
-            "score": 0.2874348095125625
-        },
-        {
-            "adjacent_score": 0.2874348095125625,
-            "feature": "L1-icache-load-misses",
-            "score": 0.28600253510013474
-        },
-        {
-            "adjacent_score": 0.28600253510013474,
-            "feature": "de_dis_dispatch_token_stalls1.int_sched_misc_token_stall",
-            "score": 0.2848438596594116
-        },
-        {
-            "adjacent_score": 0.2848438596594116,
-            "feature": "ex_ret_near_ret_mispred",
-            "score": 0.2833928786103783
-        },
-        {
-            "adjacent_score": 0.2833928786103783,
-            "feature": "l2_pf_miss_l2_hit_l3",
-            "score": 0.2833491177320506
-        },
-        {
-            "adjacent_score": 0.2833491177320506,
-            "feature": "instructions",
-            "score": 0.28261368876331305
-        },
-        {
-            "adjacent_score": 0.28261368876331305,
-            "feature": "ex_div_busy",
-            "score": 0.28201804297899136
-        },
-        {
-            "adjacent_score": 0.28201804297899136,
-            "feature": "ls_refills_from_sys.ls_mabresp_lcl_dram",
-            "score": 0.279904968934245
-        },
-        {
-            "adjacent_score": 0.279904968934245,
-            "feature": "amd_iommu_0/mem_trans_total/",
-            "score": 0.2796313915638411
-        },
-        {
-            "adjacent_score": 0.2796313915638411,
-            "feature": "ic_cache_inval.l2_invalidating_probe",
-            "score": 0.2793730868185369
-        },
-        {
-            "adjacent_score": 0.2793730868185369,
-            "feature": "bp_tlb_rel",
-            "score": 0.2792945497465804
-        },
-        {
-            "adjacent_score": 0.2792945497465804,
-            "feature": "ls_dc_accesses",
-            "score": 0.2782591123342244
-        },
-        {
-            "adjacent_score": 0.2782591123342244,
-            "feature": "l2_cache_misses_from_ic_miss",
-            "score": 0.2754510082936572
-        },
-        {
-            "adjacent_score": 0.2754510082936572,
-            "feature": "l2_request_g1.ls_rd_blk_c_s",
-            "score": 0.27536164355097714
-        },
-        {
-            "adjacent_score": 0.27536164355097714,
-            "feature": "ls_inef_sw_pref.mab_mch_cnt",
-            "score": 0.2707086592998591
-        },
-        {
-            "adjacent_score": 0.2707086592998591,
-            "feature": "ls_tablewalker.ic_type1",
-            "score": 0.2682978262014277
-        },
-        {
-            "adjacent_score": 0.2682978262014277,
-            "feature": "ex_ret_brn_far",
-            "score": 0.2670403853776566
-        },
-        {
-            "adjacent_score": 0.2670403853776566,
-            "feature": "l2_request_g1.change_to_x",
-            "score": 0.26668805692559694
-        },
-        {
-            "adjacent_score": 0.26668805692559694,
-            "feature": "ic_oc_mode_switch.ic_oc_mode_switch",
-            "score": 0.2647262639318946
-        },
-        {
-            "adjacent_score": 0.2647262639318946,
-            "feature": "ex_ret_brn",
-            "score": 0.2642559498832959
-        },
-        {
-            "adjacent_score": 0.2642559498832959,
-            "feature": "l2_cache_hits_from_l2_hwpf",
-            "score": 0.2641932243028382
-        },
-        {
-            "adjacent_score": 0.2641932243028382,
-            "feature": "de_dis_dispatch_token_stalls1.store_queue_token_stall",
-            "score": 0.2641510568178802
-        },
-        {
-            "adjacent_score": 0.2641510568178802,
-            "feature": "ex_ret_brn_ind_misp",
-            "score": 0.2640128028305817
-        },
-        {
-            "adjacent_score": 0.2640128028305817,
-            "feature": "l2_pf_miss_l2_l3",
-            "score": 0.25818492195983467
-        },
-        {
-            "adjacent_score": 0.25818492195983467,
-            "feature": "l2_cache_req_stat.ic_dc_miss_in_l2",
-            "score": 0.25632622636989844
-        },
-        {
-            "adjacent_score": 0.25632622636989844,
-            "feature": "minor-faults",
-            "score": 0.25629870412394595
-        },
-        {
-            "adjacent_score": 0.25629870412394595,
-            "feature": "l2_cache_req_stat.ls_rd_blk_l_hit_x",
-            "score": 0.2514043066163061
-        },
-        {
-            "adjacent_score": 0.2514043066163061,
-            "feature": "l2_cache_req_stat.ic_fill_miss",
-            "score": 0.24997886495863275
-        },
-        {
-            "adjacent_score": 0.24997886495863275,
-            "feature": "ic_fw32",
-            "score": 0.24825716644419682
-        },
-        {
-            "adjacent_score": 0.24825716644419682,
-            "feature": "cpu-migrations",
-            "score": 0.2461038167319085
-        },
-        {
-            "adjacent_score": 0.2461038167319085,
-            "feature": "ic_fetch_stall.ic_stall_dq_empty",
-            "score": 0.2453348120122989
-        },
-        {
-            "adjacent_score": 0.2453348120122989,
-            "feature": "l2_cache_req_stat.ls_rd_blk_l_hit_s",
-            "score": 0.2425930117010866
-        },
-        {
-            "adjacent_score": 0.2425930117010866,
-            "feature": "l2_request_g1.l2_hw_pf",
-            "score": 0.2393979406863287
-        },
-        {
-            "adjacent_score": 0.2393979406863287,
-            "feature": "bp_l1_tlb_miss_l2_tlb_miss.if2m",
-            "score": 0.2376802314736386
-        },
-        {
-            "adjacent_score": 0.2376802314736386,
-            "feature": "ls_hw_pf_dc_fill.ls_mabresp_lcl_l2",
-            "score": 0.23554089883194607
-        },
-        {
-            "adjacent_score": 0.23554089883194607,
-            "feature": "de_dis_uop_queue_empty_di0",
-            "score": 0.23280625191840354
-        },
-        {
-            "adjacent_score": 0.23280625191840354,
-            "feature": "fpu_pipe_assignment.total3",
-            "score": 0.23263642813303242
-        },
-        {
-            "adjacent_score": 0.23263642813303242,
-            "feature": "user_time",
-            "score": 0.23156667293031896
-        },
-        {
-            "adjacent_score": 0.23156667293031896,
-            "feature": "ls_pref_instr_disp.prefetch",
-            "score": 0.22968269937200603
-        },
-        {
-            "adjacent_score": 0.22968269937200603,
-            "feature": "ic_cache_fill_sys",
-            "score": 0.22939039771009329
-        },
-        {
-            "adjacent_score": 0.22939039771009329,
-            "feature": "ls_sw_pf_dc_fill.ls_mabresp_lcl_cache",
-            "score": 0.2287471485247723
-        },
-        {
-            "adjacent_score": 0.2287471485247723,
-            "feature": "fp_retired_ser_ops.sse_ctrl_ret",
-            "score": 0.22751935190095018
-        },
-        {
-            "adjacent_score": 0.22751935190095018,
-            "feature": "fp_disp_faults.ymm_fill_fault",
-            "score": 0.22729332775621636
-        },
-        {
-            "adjacent_score": 0.22729332775621636,
-            "feature": "uops_dispatched",
-            "score": 0.22661719270696867
-        },
-        {
-            "adjacent_score": 0.22661719270696867,
-            "feature": "iTLB-loads",
-            "score": 0.22381915980206202
-        },
-        {
-            "adjacent_score": 0.22381915980206202,
-            "feature": "stalled-cycles-backend",
-            "score": 0.22261487655192358
-        },
-        {
-            "adjacent_score": 0.22261487655192358,
-            "feature": "power/energy-pkg/",
-            "score": 0.22256565510953585
-        },
-        {
-            "adjacent_score": 0.22256565510953585,
-            "feature": "ex_ret_instr",
-            "score": 0.22037894080679
-        },
-        {
-            "adjacent_score": 0.22037894080679,
-            "feature": "bp_de_redirect",
-            "score": 0.22001333352612074
-        },
-        {
-            "adjacent_score": 0.22001333352612074,
-            "feature": "iTLB-load-misses",
-            "score": 0.2191068279196502
-        },
-        {
-            "adjacent_score": 0.2191068279196502,
-            "feature": "cache-misses",
-            "score": 0.21766375765541035
-        },
-        {
-            "adjacent_score": 0.21766375765541035,
-            "feature": "fpu_pipe_assignment.total1",
-            "score": 0.21602038810364332
-        },
-        {
-            "adjacent_score": 0.21602038810364332,
-            "feature": "bp_l1_tlb_fetch_hit.if2m",
-            "score": 0.21394776287969908
-        },
-        {
-            "adjacent_score": 0.21394776287969908,
-            "feature": "ls_hw_pf_dc_fill.ls_mabresp_lcl_dram",
-            "score": 0.2135349715052568
-        },
-        {
-            "adjacent_score": 0.2135349715052568,
-            "feature": "amd_iommu_0/mem_iommu_tlb_pte_hit/",
-            "score": 0.21347101838906557
-        },
-        {
-            "adjacent_score": 0.21347101838906557,
-            "feature": "L1-icache-loads",
-            "score": 0.21109314008716318
-        },
-        {
-            "adjacent_score": 0.21109314008716318,
-            "feature": "ex_ret_brn_misp",
-            "score": 0.2110893731913408
-        },
-        {
-            "adjacent_score": 0.2110893731913408,
-            "feature": "cgroup-switches",
-            "score": 0.21099513095961164
-        },
-        {
-            "adjacent_score": 0.21099513095961164,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
-            "score": 0.20997827906889643
-        },
-        {
-            "adjacent_score": 0.20997827906889643,
-            "feature": "l2_request_g1.rd_blk_x",
-            "score": 0.20837441321112982
-        },
-        {
-            "adjacent_score": 0.20837441321112982,
-            "feature": "dTLB-loads",
-            "score": 0.20675577581542193
-        },
-        {
-            "adjacent_score": 0.20675577581542193,
-            "feature": "ls_dispatch.store_dispatch",
-            "score": 0.2061481186493883
-        },
-        {
-            "adjacent_score": 0.2061481186493883,
-            "feature": "sse_avx_stalls",
-            "score": 0.20348200317139664
-        },
-        {
-            "adjacent_score": 0.20348200317139664,
-            "feature": "de_dis_dispatch_token_stalls1.fp_misc_rsrc_stall",
-            "score": 0.20346366623343393
-        },
-        {
-            "adjacent_score": 0.20346366623343393,
-            "feature": "ex_ret_fus_brnch_inst",
-            "score": 0.20345629892926498
-        },
-        {
-            "adjacent_score": 0.20345629892926498,
-            "feature": "l2_cache_req_stat.ic_dc_hit_in_l2",
-            "score": 0.20081013080963883
-        },
-        {
-            "adjacent_score": 0.20081013080963883,
-            "feature": "l2_request_g2.ls_rd_sized_nc",
-            "score": 0.1993015705386476
-        },
-        {
-            "adjacent_score": 0.1993015705386476,
-            "feature": "de_dis_dispatch_token_stalls0.alsq2_token_stall",
-            "score": 0.19890687009046282
-        },
-        {
-            "adjacent_score": 0.19890687009046282,
-            "feature": "ic_oc_mode_switch.oc_ic_mode_switch",
-            "score": 0.1980319233466048
-        },
-        {
-            "adjacent_score": 0.1980319233466048,
-            "feature": "amd_iommu_0/int_dte_hit/",
-            "score": 0.19605710707104818
-        },
-        {
-            "adjacent_score": 0.19605710707104818,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_2m_l2_miss",
-            "score": 0.18918642143162678
-        },
-        {
-            "adjacent_score": 0.18918642143162678,
-            "feature": "fpu_pipe_assignment.total0",
-            "score": 0.1891643386710098
-        },
-        {
-            "adjacent_score": 0.1891643386710098,
-            "feature": "de_dis_uops_from_decoder.opcache_dispatched",
-            "score": 0.1885961732725856
-        },
-        {
-            "adjacent_score": 0.1885961732725856,
-            "feature": "bp_l1_tlb_fetch_hit",
-            "score": 0.18830601104025524
-        },
-        {
-            "adjacent_score": 0.18830601104025524,
-            "feature": "msr/mperf/",
-            "score": 0.1863154821823496
-        },
-        {
-            "adjacent_score": 0.1863154821823496,
-            "feature": "ls_mab_alloc.loads",
-            "score": 0.1860593382630511
-        },
-        {
-            "adjacent_score": 0.1860593382630511,
-            "feature": "cache-references",
-            "score": 0.18545785468392362
-        },
-        {
-            "adjacent_score": 0.18545785468392362,
-            "feature": "l2_cache_misses_from_dc_misses",
-            "score": 0.18533382573054347
-        },
-        {
-            "adjacent_score": 0.18533382573054347,
-            "feature": "ex_ret_mmx_fp_instr.sse_instr",
-            "score": 0.18275200434391303
-        },
-        {
-            "adjacent_score": 0.18275200434391303,
-            "feature": "l2_request_g1.group2",
-            "score": 0.18247231842705913
-        },
-        {
-            "adjacent_score": 0.18247231842705913,
-            "feature": "branch-instructions",
-            "score": 0.17989499408033405
-        },
-        {
-            "adjacent_score": 0.17989499408033405,
-            "feature": "ex_ret_cond",
-            "score": 0.17801920950122385
-        },
-        {
-            "adjacent_score": 0.17801920950122385,
-            "feature": "fp_disp_faults.xmm_fill_fault",
-            "score": 0.17461135857106713
-        },
-        {
-            "adjacent_score": 0.17461135857106713,
-            "feature": "ls_locks.non_spec_lock",
-            "score": 0.17458545417273363
-        },
-        {
-            "adjacent_score": 0.17458545417273363,
-            "feature": "branch-load-misses",
-            "score": 0.17052485571191234
-        },
-        {
-            "adjacent_score": 0.17052485571191234,
-            "feature": "amd_iommu_0/vapic_int_non_guest/",
-            "score": 0.16657256041255275
-        },
-        {
-            "adjacent_score": 0.16657256041255275,
-            "feature": "ex_ret_brn_tkn_misp",
-            "score": 0.1617274070838497
-        },
-        {
-            "adjacent_score": 0.1617274070838497,
-            "feature": "ls_rdtsc",
-            "score": 0.16163739454471138
-        },
-        {
-            "adjacent_score": 0.16163739454471138,
-            "feature": "ls_refills_from_sys.ls_mabresp_lcl_l2",
-            "score": 0.1592072579753112
-        },
-        {
-            "adjacent_score": 0.1592072579753112,
-            "feature": "de_dis_dispatch_token_stalls0.sc_agu_dispatch_stall",
-            "score": 0.15887212348278013
-        },
-        {
-            "adjacent_score": 0.15887212348278013,
-            "feature": "ls_not_halted_cyc",
-            "score": 0.15871242601268643
-        },
-        {
-            "adjacent_score": 0.15871242601268643,
-            "feature": "cpu-cycles",
-            "score": 0.15533762928426587
-        },
-        {
-            "adjacent_score": 0.15533762928426587,
-            "feature": "L1-dcache-prefetches",
-            "score": 0.1549466981240495
-        },
-        {
-            "adjacent_score": 0.1549466981240495,
-            "feature": "l2_cache_req_stat.ic_fill_hit_s",
-            "score": 0.1488632369089773
-        },
-        {
-            "adjacent_score": 0.1488632369089773,
-            "feature": "l2_cache_accesses_from_ic_misses",
-            "score": 0.14765035861377518
-        },
-        {
-            "adjacent_score": 0.14765035861377518,
-            "feature": "de_dis_dispatch_token_stalls1.taken_branch_buffer_rsrc_stall",
-            "score": 0.14481381594032205
-        },
-        {
-            "adjacent_score": 0.14481381594032205,
-            "feature": "l2_cache_hits_from_dc_misses",
-            "score": 0.14155175490043614
-        },
-        {
-            "adjacent_score": 0.14155175490043614,
-            "feature": "amd_iommu_0/mem_dte_mis/",
-            "score": 0.1414167641590378
-        },
-        {
-            "adjacent_score": 0.1414167641590378,
+            "adjacent_score": 1.4428965622836825,
             "feature": "de_dis_uops_from_decoder",
-            "score": 0.13902934643359588
+            "score": 1.4274421248120914
         },
         {
-            "adjacent_score": 0.13902934643359588,
-            "feature": "ex_ret_near_ret",
-            "score": 0.1369982036080133
+            "adjacent_score": 1.4274421248120914,
+            "feature": "ls_dc_accesses",
+            "score": 1.422102520239911
         },
         {
-            "adjacent_score": 0.1369982036080133,
-            "feature": "fp_ret_sse_avx_ops.add_sub_flops",
-            "score": 0.13655542389608888
+            "adjacent_score": 1.422102520239911,
+            "feature": "instructions",
+            "score": 1.4019667525083142
         },
         {
-            "adjacent_score": 0.13655542389608888,
-            "feature": "amd_iommu_0/vapic_int_guest/",
-            "score": 0.13546751947356483
+            "adjacent_score": 1.4019667525083142,
+            "feature": "ls_dispatch.store_dispatch",
+            "score": 1.393529551465733
         },
         {
-            "adjacent_score": 0.13546751947356483,
-            "feature": "l2_cache_req_stat.ic_access_in_l2",
-            "score": 0.13491758111928576
-        },
-        {
-            "adjacent_score": 0.13491758111928576,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_miss",
-            "score": 0.1345763457957574
-        },
-        {
-            "adjacent_score": 0.1345763457957574,
-            "feature": "alignment-faults",
-            "score": 0.13004443618087969
-        },
-        {
-            "adjacent_score": 0.13004443618087969,
-            "feature": "branch-misses",
-            "score": 0.12314812797074692
-        },
-        {
-            "adjacent_score": 0.12314812797074692,
-            "feature": "l2_wcb_req.wcb_close",
-            "score": 0.1225288958828128
-        },
-        {
-            "adjacent_score": 0.1225288958828128,
-            "feature": "ic_cache_inval.fill_invalidated",
-            "score": 0.1211468111709939
-        },
-        {
-            "adjacent_score": 0.1211468111709939,
-            "feature": "fp_disp_faults.ymm_spill_fault",
-            "score": 0.12088036828754944
-        },
-        {
-            "adjacent_score": 0.12088036828754944,
-            "feature": "l2_request_g1.all_no_prefetch",
-            "score": 0.11851649269252729
-        },
-        {
-            "adjacent_score": 0.11851649269252729,
-            "feature": "l2_request_g2.group1",
-            "score": 0.11756464958455703
-        },
-        {
-            "adjacent_score": 0.11756464958455703,
-            "feature": "l2_request_g1.rd_blk_l",
-            "score": 0.11291250298200817
-        },
-        {
-            "adjacent_score": 0.11291250298200817,
+            "adjacent_score": 1.393529551465733,
             "feature": "all_dc_accesses",
-            "score": 0.11142142065064586
+            "score": 1.388061829638184
         },
         {
-            "adjacent_score": 0.11142142065064586,
-            "feature": "ls_refills_from_sys.ls_mabresp_lcl_cache",
-            "score": 0.10942518057534034
+            "adjacent_score": 1.388061829638184,
+            "feature": "ex_ret_instr",
+            "score": 1.3702341016337596
         },
         {
-            "adjacent_score": 0.10942518057534034,
-            "feature": "l2_cache_req_stat.ic_fill_hit_x",
-            "score": 0.1053889133175816
+            "adjacent_score": 1.3702341016337596,
+            "feature": "cache-misses",
+            "score": 1.3627899747990742
         },
         {
-            "adjacent_score": 0.1053889133175816,
-            "feature": "msr/aperf/",
-            "score": 0.098882674738487
+            "adjacent_score": 1.3627899747990742,
+            "feature": "l2_cache_req_stat.ic_dc_miss_in_l2",
+            "score": 1.3578092032707625
         },
         {
-            "adjacent_score": 0.098882674738487,
-            "feature": "ic_fetch_stall.ic_stall_any",
-            "score": 0.09229663224454576
+            "adjacent_score": 1.3578092032707625,
+            "feature": "ls_dispatch.ld_dispatch",
+            "score": 1.3463544252329807
         },
         {
-            "adjacent_score": 0.09229663224454576,
-            "feature": "ls_dispatch.ld_st_dispatch",
-            "score": 0.09078963397407458
+            "adjacent_score": 1.3463544252329807,
+            "feature": "l2_cache_req_stat.ls_rd_blk_c",
+            "score": 1.3080674960003442
         },
         {
-            "adjacent_score": 0.09078963397407458,
-            "feature": "l2_request_g1.cacheable_ic_read",
-            "score": 0.09074756485516744
+            "adjacent_score": 1.3080674960003442,
+            "feature": "bp_l1_tlb_fetch_hit",
+            "score": 1.2958825896358763
         },
         {
-            "adjacent_score": 0.09074756485516744,
-            "feature": "bp_l2_btb_correct",
-            "score": 0.08846180644574098
+            "adjacent_score": 1.2958825896358763,
+            "feature": "ex_ret_brn_tkn",
+            "score": 1.2858397881317662
         },
         {
-            "adjacent_score": 0.08846180644574098,
-            "feature": "fp_ret_sse_avx_ops.mac_flops",
-            "score": 0.08564829070906521
+            "adjacent_score": 1.2858397881317662,
+            "feature": "l2_cache_misses_from_dc_misses",
+            "score": 1.2802595354954578
         },
         {
-            "adjacent_score": 0.08564829070906521,
-            "feature": "ex_ret_brn_resync",
-            "score": 0.07993844997569166
+            "adjacent_score": 1.2802595354954578,
+            "feature": "bp_l1_tlb_fetch_hit.if4k",
+            "score": 1.2673919069952841
         },
         {
-            "adjacent_score": 0.07993844997569166,
-            "feature": "ls_sw_pf_dc_fill.ls_mabresp_rmt_dram",
-            "score": 0.07860476187147558
+            "adjacent_score": 1.2673919069952841,
+            "feature": "cpu-cycles",
+            "score": 1.2666611497512323
         },
         {
-            "adjacent_score": 0.07860476187147558,
-            "feature": "ex_ret_mmx_fp_instr.x87_instr",
-            "score": 0.07760287328967586
-        },
-        {
-            "adjacent_score": 0.07760287328967586,
-            "feature": "de_dis_dispatch_token_stalls0.agsq_token_stall",
-            "score": 0.07642182338338355
-        },
-        {
-            "adjacent_score": 0.07642182338338355,
-            "feature": "fp_disp_faults.x87_fill_fault",
-            "score": 0.07236486882118731
-        },
-        {
-            "adjacent_score": 0.07236486882118731,
-            "feature": "ls_tablewalker.dc_type1",
-            "score": 0.07020854062379911
-        },
-        {
-            "adjacent_score": 0.07020854062379911,
-            "feature": "l2_request_g2.ic_rd_sized",
-            "score": 0.06876730386226315
-        },
-        {
-            "adjacent_score": 0.06876730386226315,
-            "feature": "amd_iommu_0/mem_pass_excl/",
-            "score": 0.06648896149418526
-        },
-        {
-            "adjacent_score": 0.06648896149418526,
-            "feature": "amd_iommu_0/ign_rd_wr_mmio_1ff8h/",
-            "score": 0.06506568342082941
-        },
-        {
-            "adjacent_score": 0.06506568342082941,
-            "feature": "l2_cache_accesses_from_dc_misses",
-            "score": 0.05969972866270057
-        },
-        {
-            "adjacent_score": 0.05969972866270057,
-            "feature": "ls_pref_instr_disp.prefetch_nta",
-            "score": 0.05873547120913836
-        },
-        {
-            "adjacent_score": 0.05873547120913836,
-            "feature": "amd_iommu_0/mem_iommu_tlb_pde_hit/",
-            "score": 0.05822349615593003
-        },
-        {
-            "adjacent_score": 0.05822349615593003,
-            "feature": "system_time",
-            "score": 0.05648431145944022
-        },
-        {
-            "adjacent_score": 0.05648431145944022,
+            "adjacent_score": 1.2666611497512323,
             "feature": "ex_ret_cops",
-            "score": 0.05637730671968555
+            "score": 1.2654665586797158
         },
         {
-            "adjacent_score": 0.05637730671968555,
-            "feature": "ls_locks.spec_lock_hi_spec",
-            "score": 0.05547278594922256
+            "adjacent_score": 1.2654665586797158,
+            "feature": "branch-loads",
+            "score": 1.2598237392640148
         },
         {
-            "adjacent_score": 0.05547278594922256,
-            "feature": "l2_wcb_req.wcb_write",
-            "score": 0.054548390069665054
+            "adjacent_score": 1.2598237392640148,
+            "feature": "de_dis_uops_from_decoder.opcache_dispatched",
+            "score": 1.2470417085839487
         },
         {
-            "adjacent_score": 0.054548390069665054,
+            "adjacent_score": 1.2470417085839487,
+            "feature": "page-faults",
+            "score": 1.2390160786421816
+        },
+        {
+            "adjacent_score": 1.2390160786421816,
+            "feature": "cpu-clock",
+            "score": 1.2263494568985145
+        },
+        {
+            "adjacent_score": 1.2263494568985145,
+            "feature": "branch-instructions",
+            "score": 1.210375076410641
+        },
+        {
+            "adjacent_score": 1.210375076410641,
+            "feature": "user_time",
+            "score": 1.2024207669934843
+        },
+        {
+            "adjacent_score": 1.2024207669934843,
+            "feature": "ls_stlf",
+            "score": 1.1743904449727185
+        },
+        {
+            "adjacent_score": 1.1743904449727185,
+            "feature": "ls_not_halted_cyc",
+            "score": 1.1725987013869332
+        },
+        {
+            "adjacent_score": 1.1725987013869332,
+            "feature": "ex_div_busy",
+            "score": 1.170776701457938
+        },
+        {
+            "adjacent_score": 1.170776701457938,
+            "feature": "ex_ret_brn",
+            "score": 1.1659803675845142
+        },
+        {
+            "adjacent_score": 1.1659803675845142,
+            "feature": "ic_fetch_stall.ic_stall_any",
+            "score": 1.16139149626708
+        },
+        {
+            "adjacent_score": 1.16139149626708,
+            "feature": "minor-faults",
+            "score": 1.1307163445346649
+        },
+        {
+            "adjacent_score": 1.1307163445346649,
+            "feature": "ls_refills_from_sys.ls_mabresp_lcl_cache",
+            "score": 1.0891574455473956
+        },
+        {
+            "adjacent_score": 1.0891574455473956,
+            "feature": "l2_request_g1.all_no_prefetch",
+            "score": 1.0797140951363025
+        },
+        {
+            "adjacent_score": 1.0797140951363025,
+            "feature": "l2_request_g2.ls_rd_sized_nc",
+            "score": 1.0682791326824215
+        },
+        {
+            "adjacent_score": 1.0682791326824215,
             "feature": "L1-dcache-load-misses",
-            "score": 0.053798947748264325
+            "score": 1.060922282371454
         },
         {
-            "adjacent_score": 0.053798947748264325,
-            "feature": "bp_l1_tlb_miss_l2_hit",
-            "score": 0.052595805355322156
+            "adjacent_score": 1.060922282371454,
+            "feature": "task-clock",
+            "score": 1.0581081915368578
         },
         {
-            "adjacent_score": 0.052595805355322156,
-            "feature": "amd_iommu_0/cmd_processed_inv/",
-            "score": 0.05121643455185776
+            "adjacent_score": 1.0581081915368578,
+            "feature": "stalled-cycles-backend",
+            "score": 1.0556368375482958
         },
         {
-            "adjacent_score": 0.05121643455185776,
+            "adjacent_score": 1.0556368375482958,
+            "feature": "l2_cache_accesses_from_dc_misses",
+            "score": 1.0521463908453383
+        },
+        {
+            "adjacent_score": 1.0521463908453383,
+            "feature": "l2_request_g1.rd_blk_l",
+            "score": 1.0381321618466193
+        },
+        {
+            "adjacent_score": 1.0381321618466193,
+            "feature": "l2_fill_pending.l2_fill_busy",
+            "score": 1.0312596304122974
+        },
+        {
+            "adjacent_score": 1.0312596304122974,
+            "feature": "ex_ret_fus_brnch_inst",
+            "score": 1.0293822953501146
+        },
+        {
+            "adjacent_score": 1.0293822953501146,
+            "feature": "ls_int_taken",
+            "score": 1.0265463630479537
+        },
+        {
+            "adjacent_score": 1.0265463630479537,
+            "feature": "l2_request_g1.rd_blk_x",
+            "score": 1.0155748289700832
+        },
+        {
+            "adjacent_score": 1.0155748289700832,
+            "feature": "l2_request_g2.group1",
+            "score": 1.0072547519082193
+        },
+        {
+            "adjacent_score": 1.0072547519082193,
+            "feature": "l2_request_g1.group2",
+            "score": 0.9978754356729591
+        },
+        {
+            "adjacent_score": 0.9978754356729591,
+            "feature": "ls_refills_from_sys.ls_mabresp_lcl_l2",
+            "score": 0.9917481332064235
+        },
+        {
+            "adjacent_score": 0.9917481332064235,
+            "feature": "cache-references",
+            "score": 0.9831762136232873
+        },
+        {
+            "adjacent_score": 0.9831762136232873,
+            "feature": "ic_fetch_stall.ic_stall_back_pressure",
+            "score": 0.9567853040075147
+        },
+        {
+            "adjacent_score": 0.9567853040075147,
+            "feature": "ex_ret_cond",
+            "score": 0.9378756484929207
+        },
+        {
+            "adjacent_score": 0.9378756484929207,
+            "feature": "l2_request_g1.ls_rd_blk_c_s",
+            "score": 0.9205357792269613
+        },
+        {
+            "adjacent_score": 0.9205357792269613,
+            "feature": "l2_latency.l2_cycles_waiting_on_fills",
+            "score": 0.9185385217379758
+        },
+        {
+            "adjacent_score": 0.9185385217379758,
             "feature": "ls_mab_alloc.dc_prefetcher",
-            "score": 0.049107146250302325
+            "score": 0.9030982186561345
         },
         {
-            "adjacent_score": 0.049107146250302325,
-            "feature": "ls_refills_from_sys.ls_mabresp_rmt_dram",
-            "score": 0.04828160191476982
+            "adjacent_score": 0.9030982186561345,
+            "feature": "ls_hw_pf_dc_fill.ls_mabresp_lcl_l2",
+            "score": 0.902644899442175
         },
         {
-            "adjacent_score": 0.04828160191476982,
-            "feature": "l2_wcb_req.zero_byte_store",
-            "score": 0.048059778975636736
+            "adjacent_score": 0.902644899442175,
+            "feature": "L1-dcache-prefetches",
+            "score": 0.9021847263129188
         },
         {
-            "adjacent_score": 0.048059778975636736,
-            "feature": "ls_hw_pf_dc_fill.ls_mabresp_rmt_dram",
-            "score": 0.045900410287288196
+            "adjacent_score": 0.9021847263129188,
+            "feature": "ls_mab_alloc.stores",
+            "score": 0.8912290060560641
         },
         {
-            "adjacent_score": 0.045900410287288196,
-            "feature": "amd_iommu_0/tlb_inv/",
-            "score": 0.03567177105076391
+            "adjacent_score": 0.8912290060560641,
+            "feature": "ls_mab_alloc.loads",
+            "score": 0.8544906248688191
         },
         {
-            "adjacent_score": 0.03567177105076391,
-            "feature": "dummy",
-            "score": 0.03494062231964978
+            "adjacent_score": 0.8544906248688191,
+            "feature": "l2_cache_req_stat.ic_dc_hit_in_l2",
+            "score": 0.8503911651115628
         },
         {
-            "adjacent_score": 0.03494062231964978,
-            "feature": "ls_ret_cl_flush",
-            "score": 0.03438154448412645
+            "adjacent_score": 0.8503911651115628,
+            "feature": "branch-misses",
+            "score": 0.8197572364075167
         },
         {
-            "adjacent_score": 0.03438154448412645,
+            "adjacent_score": 0.8197572364075167,
+            "feature": "l2_cache_req_stat.ls_rd_blk_cs",
+            "score": 0.8187196848821428
+        },
+        {
+            "adjacent_score": 0.8187196848821428,
+            "feature": "ex_div_count",
+            "score": 0.8043734402312102
+        },
+        {
+            "adjacent_score": 0.8043734402312102,
+            "feature": "de_dis_uops_from_decoder.decoder_dispatched",
+            "score": 0.7985205763154175
+        },
+        {
+            "adjacent_score": 0.7985205763154175,
+            "feature": "branch-load-misses",
+            "score": 0.7827596053612584
+        },
+        {
+            "adjacent_score": 0.7827596053612584,
+            "feature": "l2_cache_req_stat.ic_access_in_l2",
+            "score": 0.7810192439673918
+        },
+        {
+            "adjacent_score": 0.7810192439673918,
+            "feature": "de_dis_uop_queue_empty_di0",
+            "score": 0.7800724936173609
+        },
+        {
+            "adjacent_score": 0.7800724936173609,
+            "feature": "ex_ret_brn_misp",
+            "score": 0.7794416095790724
+        },
+        {
+            "adjacent_score": 0.7794416095790724,
+            "feature": "l2_cache_accesses_from_ic_misses",
+            "score": 0.7773812324501503
+        },
+        {
+            "adjacent_score": 0.7773812324501503,
+            "feature": "l2_cache_req_stat.ls_rd_blk_l_hit_x",
+            "score": 0.7741957863184119
+        },
+        {
+            "adjacent_score": 0.7741957863184119,
+            "feature": "l2_request_g1.cacheable_ic_read",
+            "score": 0.7731524790934938
+        },
+        {
+            "adjacent_score": 0.7731524790934938,
+            "feature": "l2_cache_req_stat.ls_rd_blk_x",
+            "score": 0.7673784965740666
+        },
+        {
+            "adjacent_score": 0.7673784965740666,
+            "feature": "fp_retired_ser_ops.x87_ctrl_ret",
+            "score": 0.7628101603063948
+        },
+        {
+            "adjacent_score": 0.7628101603063948,
+            "feature": "l2_cache_hits_from_l2_hwpf",
+            "score": 0.7621942406933755
+        },
+        {
+            "adjacent_score": 0.7621942406933755,
+            "feature": "ic_cache_fill_sys",
+            "score": 0.7589296356231583
+        },
+        {
+            "adjacent_score": 0.7589296356231583,
+            "feature": "ex_ret_mmx_fp_instr.sse_instr",
+            "score": 0.752253536763158
+        },
+        {
+            "adjacent_score": 0.752253536763158,
+            "feature": "L1-icache-loads",
+            "score": 0.7500501716195771
+        },
+        {
+            "adjacent_score": 0.7500501716195771,
+            "feature": "ic_cache_fill_l2",
+            "score": 0.7487658231287035
+        },
+        {
+            "adjacent_score": 0.7487658231287035,
+            "feature": "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+            "score": 0.745559949106152
+        },
+        {
+            "adjacent_score": 0.745559949106152,
+            "feature": "l2_cache_hits_from_dc_misses",
+            "score": 0.7379304337277071
+        },
+        {
+            "adjacent_score": 0.7379304337277071,
+            "feature": "de_dis_dispatch_token_stalls0.agsq_token_stall",
+            "score": 0.7325787830549833
+        },
+        {
+            "adjacent_score": 0.7325787830549833,
+            "feature": "ex_ret_near_ret",
+            "score": 0.7321214901645248
+        },
+        {
+            "adjacent_score": 0.7321214901645248,
+            "feature": "ex_ret_mmx_fp_instr.x87_instr",
+            "score": 0.7294402810535159
+        },
+        {
+            "adjacent_score": 0.7294402810535159,
+            "feature": "ex_ret_brn_tkn_misp",
+            "score": 0.7291410061305292
+        },
+        {
+            "adjacent_score": 0.7291410061305292,
             "feature": "l2_cache_hits_from_ic_misses",
-            "score": 0.034380911491844746
+            "score": 0.7288338458811237
         },
         {
-            "adjacent_score": 0.034380911491844746,
-            "feature": "msr/tsc/",
-            "score": 0.03143934537071891
+            "adjacent_score": 0.7288338458811237,
+            "feature": "ex_ret_brn_far",
+            "score": 0.7261613097790947
         },
         {
-            "adjacent_score": 0.03143934537071891,
-            "feature": "amd_iommu_0/cmd_processed/",
-            "score": 0.02972070722727249
+            "adjacent_score": 0.7261613097790947,
+            "feature": "fpu_pipe_assignment.total",
+            "score": 0.7209966855905319
         },
         {
-            "adjacent_score": 0.02972070722727249,
-            "feature": "amd_iommu_0/smi_recv/",
-            "score": 0.027356895780031643
+            "adjacent_score": 0.7209966855905319,
+            "feature": "de_dis_dispatch_token_stalls0.alsq3_0_token_stall",
+            "score": 0.7204961915542869
         },
         {
-            "adjacent_score": 0.027356895780031643,
-            "feature": "l2_request_g2.smc_inval",
-            "score": 0.025894118221557516
+            "adjacent_score": 0.7204961915542869,
+            "feature": "l2_cache_req_stat.ic_fill_hit_s",
+            "score": 0.7159364854515133
         },
         {
-            "adjacent_score": 0.025894118221557516,
-            "feature": "amd_iommu_0/page_tbl_read_tot/",
-            "score": 0.02419745103604143
+            "adjacent_score": 0.7159364854515133,
+            "feature": "ls_locks.spec_lock_hi_spec",
+            "score": 0.715693100390645
         },
         {
-            "adjacent_score": 0.02419745103604143,
-            "feature": "amd_iommu_0/int_dte_mis/",
-            "score": 0.02168245104714428
+            "adjacent_score": 0.715693100390645,
+            "feature": "ex_ret_brn_resync",
+            "score": 0.7155930485936515
         },
         {
-            "adjacent_score": 0.02168245104714428,
-            "feature": "l2_request_g2.bus_locks_responses",
-            "score": 0.021278420126073172
+            "adjacent_score": 0.7155930485936515,
+            "feature": "fpu_pipe_assignment.total2",
+            "score": 0.7102651114544001
         },
         {
-            "adjacent_score": 0.021278420126073172,
-            "feature": "ls_st_commit_cancel2.st_commit_cancel_wcb_full",
-            "score": 0.021030406215849062
-        },
-        {
-            "adjacent_score": 0.021030406215849062,
-            "feature": "fp_retired_ser_ops.x87_bot_ret",
-            "score": 0.016874405202500053
-        },
-        {
-            "adjacent_score": 0.016874405202500053,
-            "feature": "bp_l1_tlb_miss_l2_tlb_miss.if1g",
-            "score": 0.015264110911096918
-        },
-        {
-            "adjacent_score": 0.015264110911096918,
-            "feature": "ex_tagged_ibs_ops.ibs_count_rollover",
-            "score": 0.014930889285312166
-        },
-        {
-            "adjacent_score": 0.014930889285312166,
-            "feature": "ls_refills_from_sys.ls_mabresp_rmt_cache",
-            "score": 0.014179699142324864
-        },
-        {
-            "adjacent_score": 0.014179699142324864,
-            "feature": "fp_ret_sse_avx_ops.div_flops",
-            "score": 0.014084748231957267
-        },
-        {
-            "adjacent_score": 0.014084748231957267,
+            "adjacent_score": 0.7102651114544001,
             "feature": "de_dis_dispatch_token_stalls1.int_phy_reg_file_token_stall",
-            "score": 0.012396133639767548
+            "score": 0.7059308741420929
         },
         {
-            "adjacent_score": 0.012396133639767548,
+            "adjacent_score": 0.7059308741420929,
+            "feature": "l2_cache_req_stat.ic_fill_miss",
+            "score": 0.7022546481077008
+        },
+        {
+            "adjacent_score": 0.7022546481077008,
+            "feature": "bp_de_redirect",
+            "score": 0.7018401510611727
+        },
+        {
+            "adjacent_score": 0.7018401510611727,
+            "feature": "ic_oc_mode_switch.ic_oc_mode_switch",
+            "score": 0.6958717793974825
+        },
+        {
+            "adjacent_score": 0.6958717793974825,
+            "feature": "ic_fetch_stall.ic_stall_dq_empty",
+            "score": 0.6863551087919166
+        },
+        {
+            "adjacent_score": 0.6863551087919166,
+            "feature": "l2_pf_hit_l2",
+            "score": 0.6837734310953913
+        },
+        {
+            "adjacent_score": 0.6837734310953913,
+            "feature": "l2_request_g1.l2_hw_pf",
+            "score": 0.6725968253920374
+        },
+        {
+            "adjacent_score": 0.6725968253920374,
+            "feature": "ic_oc_mode_switch.oc_ic_mode_switch",
+            "score": 0.6717586408552645
+        },
+        {
+            "adjacent_score": 0.6717586408552645,
+            "feature": "l2_pf_miss_l2_hit_l3",
+            "score": 0.6695552458480583
+        },
+        {
+            "adjacent_score": 0.6695552458480583,
+            "feature": "l2_cache_misses_from_ic_miss",
+            "score": 0.6691594163394079
+        },
+        {
+            "adjacent_score": 0.6691594163394079,
+            "feature": "stalled-cycles-frontend",
+            "score": 0.6684550520316597
+        },
+        {
+            "adjacent_score": 0.6684550520316597,
+            "feature": "ic_fw32",
+            "score": 0.6610469034101292
+        },
+        {
+            "adjacent_score": 0.6610469034101292,
+            "feature": "ls_hw_pf_dc_fill.ls_mabresp_lcl_cache",
+            "score": 0.6598276399480696
+        },
+        {
+            "adjacent_score": 0.6598276399480696,
+            "feature": "fpu_pipe_assignment.total3",
+            "score": 0.6593362022050973
+        },
+        {
+            "adjacent_score": 0.6593362022050973,
+            "feature": "ls_dispatch.ld_st_dispatch",
+            "score": 0.6593223656579075
+        },
+        {
+            "adjacent_score": 0.6593223656579075,
+            "feature": "ls_pref_instr_disp",
+            "score": 0.6509166523946281
+        },
+        {
+            "adjacent_score": 0.6509166523946281,
+            "feature": "de_dis_dispatch_token_stalls0.alsq1_token_stall",
+            "score": 0.6502792709625478
+        },
+        {
+            "adjacent_score": 0.6502792709625478,
+            "feature": "ic_cache_inval.fill_invalidated",
+            "score": 0.6336809798204555
+        },
+        {
+            "adjacent_score": 0.6336809798204555,
+            "feature": "L1-icache-load-misses",
+            "score": 0.6220481640783584
+        },
+        {
+            "adjacent_score": 0.6220481640783584,
+            "feature": "ls_pref_instr_disp.prefetch_w",
+            "score": 0.6193857826424964
+        },
+        {
+            "adjacent_score": 0.6193857826424964,
             "feature": "de_dis_dispatch_token_stalls0.alu_token_stall",
-            "score": 0.012119840754858835
+            "score": 0.6056152129373298
         },
         {
-            "adjacent_score": 0.012119840754858835,
-            "feature": "l2_request_g2.ls_rd_sized",
-            "score": 0.009546270587200922
+            "adjacent_score": 0.6056152129373298,
+            "feature": "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+            "score": 0.5948102964765378
         },
         {
-            "adjacent_score": 0.009546270587200922,
-            "feature": "amd_iommu_0/mem_iommu_tlb_pte_mis/",
-            "score": 0.006356042611181056
+            "adjacent_score": 0.5948102964765378,
+            "feature": "dTLB-load-misses",
+            "score": 0.5842244037799844
         },
         {
-            "adjacent_score": 0.006356042611181056,
-            "feature": "amd_iommu_0/mem_target_abort/",
-            "score": 0.00398400460778392
+            "adjacent_score": 0.5842244037799844,
+            "feature": "ic_fw32_miss",
+            "score": 0.5754381894263547
         },
         {
-            "adjacent_score": 0.00398400460778392,
-            "feature": "amd_iommu_0/page_tbl_read_gst/",
-            "score": 0.0008910665136503404
+            "adjacent_score": 0.5754381894263547,
+            "feature": "l2_pf_miss_l2_l3",
+            "score": 0.5619287281800416
         },
         {
-            "adjacent_score": 0.0008910665136503404,
-            "feature": "amd_iommu_0/smi_blk/",
-            "score": 0.0008593851638711847
+            "adjacent_score": 0.5619287281800416,
+            "feature": "ls_rdtsc",
+            "score": 0.5543447164346706
         },
         {
-            "adjacent_score": 0.0008593851638711847,
-            "feature": "ls_l1_d_tlb_miss.tlb_reload_1g_l2_miss",
-            "score": 0.0
+            "adjacent_score": 0.5543447164346706,
+            "feature": "l2_request_g1.change_to_x",
+            "score": 0.546411125354139
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "l2_wcb_req.cl_zero",
-            "score": 0.0
+            "adjacent_score": 0.546411125354139,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss",
+            "score": 0.5415588069072905
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "ls_tlb_flush",
-            "score": 0.0
+            "adjacent_score": 0.5415588069072905,
+            "feature": "ls_tablewalker.ic_type1",
+            "score": 0.5402662974331474
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "amd_iommu_0/mem_dte_hit/",
-            "score": 0.0
+            "adjacent_score": 0.5402662974331474,
+            "feature": "bp_l2_btb_correct",
+            "score": 0.5184115684347503
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "ex_tagged_ibs_ops.ibs_tagged_ops",
-            "score": 0.0
+            "adjacent_score": 0.5184115684347503,
+            "feature": "ex_ret_near_ret_mispred",
+            "score": 0.5150320174254435
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "amd_iommu_0/mem_iommu_tlb_pde_mis/",
-            "score": 0.0
+            "adjacent_score": 0.5150320174254435,
+            "feature": "ls_l1_d_tlb_miss.all",
+            "score": 0.5126526647714322
         },
         {
-            "adjacent_score": 0.0,
+            "adjacent_score": 0.5126526647714322,
+            "feature": "ls_locks.spec_lock_lo_spec",
+            "score": 0.5101852296177829
+        },
+        {
+            "adjacent_score": 0.5101852296177829,
+            "feature": "bp_tlb_rel",
+            "score": 0.5096975411030287
+        },
+        {
+            "adjacent_score": 0.5096975411030287,
+            "feature": "ls_tablewalker.dc_type0",
+            "score": 0.5033356287963238
+        },
+        {
+            "adjacent_score": 0.5033356287963238,
+            "feature": "l2_dtlb_misses",
+            "score": 0.5032005367140906
+        },
+        {
+            "adjacent_score": 0.5032005367140906,
+            "feature": "ic_cache_inval.l2_invalidating_probe",
+            "score": 0.5011110508288197
+        },
+        {
+            "adjacent_score": 0.5011110508288197,
+            "feature": "ls_tablewalker.dside",
+            "score": 0.49819736295479977
+        },
+        {
+            "adjacent_score": 0.49819736295479977,
+            "feature": "ls_tablewalker.dc_type1",
+            "score": 0.49340768411055214
+        },
+        {
+            "adjacent_score": 0.49340768411055214,
+            "feature": "bp_l1_btb_correct",
+            "score": 0.48510435535067087
+        },
+        {
+            "adjacent_score": 0.48510435535067087,
+            "feature": "iTLB-load-misses",
+            "score": 0.47824562620506716
+        },
+        {
+            "adjacent_score": 0.47824562620506716,
+            "feature": "sse_avx_stalls",
+            "score": 0.47805898749767417
+        },
+        {
+            "adjacent_score": 0.47805898749767417,
+            "feature": "l1_dtlb_misses",
+            "score": 0.4748179433662436
+        },
+        {
+            "adjacent_score": 0.4748179433662436,
+            "feature": "dTLB-loads",
+            "score": 0.46883217293155033
+        },
+        {
+            "adjacent_score": 0.46883217293155033,
+            "feature": "l2_itlb_misses",
+            "score": 0.46755024981104665
+        },
+        {
+            "adjacent_score": 0.46755024981104665,
+            "feature": "bp_l1_tlb_miss_l2_tlb_miss",
+            "score": 0.46120162138767995
+        },
+        {
+            "adjacent_score": 0.46120162138767995,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+            "score": 0.45745108224097697
+        },
+        {
+            "adjacent_score": 0.45745108224097697,
+            "feature": "ls_tablewalker.ic_type0",
+            "score": 0.4540780387074759
+        },
+        {
+            "adjacent_score": 0.4540780387074759,
+            "feature": "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+            "score": 0.4453406833826832
+        },
+        {
+            "adjacent_score": 0.4453406833826832,
+            "feature": "major-faults",
+            "score": 0.4376287386587139
+        },
+        {
+            "adjacent_score": 0.4376287386587139,
+            "feature": "bp_l1_tlb_miss_l2_hit",
+            "score": 0.4347049261113236
+        },
+        {
+            "adjacent_score": 0.4347049261113236,
+            "feature": "ls_bad_status2.stli_other",
+            "score": 0.4237154401698633
+        },
+        {
+            "adjacent_score": 0.4237154401698633,
+            "feature": "ls_tablewalker.iside",
+            "score": 0.4236961129401342
+        },
+        {
+            "adjacent_score": 0.4236961129401342,
+            "feature": "fp_retired_ser_ops.sse_ctrl_ret",
+            "score": 0.4187403556315008
+        },
+        {
+            "adjacent_score": 0.4187403556315008,
+            "feature": "l2_cache_req_stat.ls_rd_blk_l_hit_s",
+            "score": 0.41335847247967505
+        },
+        {
+            "adjacent_score": 0.41335847247967505,
+            "feature": "bp_l1_tlb_fetch_hit.if2m",
+            "score": 0.40780760878514943
+        },
+        {
+            "adjacent_score": 0.40780760878514943,
+            "feature": "fp_disp_faults.ymm_fill_fault",
+            "score": 0.4043443742343369
+        },
+        {
+            "adjacent_score": 0.4043443742343369,
+            "feature": "fp_disp_faults.xmm_fill_fault",
+            "score": 0.40049935681078264
+        },
+        {
+            "adjacent_score": 0.40049935681078264,
+            "feature": "iTLB-loads",
+            "score": 0.39815013136214317
+        },
+        {
+            "adjacent_score": 0.39815013136214317,
+            "feature": "fp_disp_faults.x87_fill_fault",
+            "score": 0.3835740343058469
+        },
+        {
+            "adjacent_score": 0.3835740343058469,
+            "feature": "de_dis_dispatch_token_stalls0.alsq2_token_stall",
+            "score": 0.38053654596105035
+        },
+        {
+            "adjacent_score": 0.38053654596105035,
+            "feature": "de_dis_dispatch_token_stalls1.fp_misc_rsrc_stall",
+            "score": 0.36970382482677966
+        },
+        {
+            "adjacent_score": 0.36970382482677966,
+            "feature": "system_time",
+            "score": 0.36407728685233565
+        },
+        {
+            "adjacent_score": 0.36407728685233565,
+            "feature": "ls_inef_sw_pref.mab_mch_cnt",
+            "score": 0.362690572467538
+        },
+        {
+            "adjacent_score": 0.362690572467538,
+            "feature": "de_dis_dispatch_token_stalls1.taken_branch_buffer_rsrc_stall",
+            "score": 0.32881294184997145
+        },
+        {
+            "adjacent_score": 0.32881294184997145,
+            "feature": "ex_ret_brn_ind_misp",
+            "score": 0.3204945299139763
+        },
+        {
+            "adjacent_score": 0.3204945299139763,
+            "feature": "bp_snp_re_sync",
+            "score": 0.3120166458121947
+        },
+        {
+            "adjacent_score": 0.3120166458121947,
+            "feature": "ls_inef_sw_pref.data_pipe_sw_pf_dc_hit",
+            "score": 0.3092866259438001
+        },
+        {
+            "adjacent_score": 0.3092866259438001,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_2m_l2_miss",
+            "score": 0.290224970215045
+        },
+        {
+            "adjacent_score": 0.290224970215045,
+            "feature": "ls_locks.non_spec_lock",
+            "score": 0.2726817430701467
+        },
+        {
+            "adjacent_score": 0.2726817430701467,
             "feature": "de_dis_dispatch_token_stalls0.retire_token_stall",
-            "score": 0.0
+            "score": 0.2591074527346464
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "l2_request_g2.ic_rd_sized_nc",
-            "score": 0.0
+            "adjacent_score": 0.2591074527346464,
+            "feature": "de_dis_dispatch_token_stalls1.int_sched_misc_token_stall",
+            "score": 0.2566328958126465
         },
         {
-            "adjacent_score": 0.0,
+            "adjacent_score": 0.2566328958126465,
+            "feature": "ls_refills_from_sys.ls_mabresp_lcl_dram",
+            "score": 0.2376185279745413
+        },
+        {
+            "adjacent_score": 0.2376185279745413,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_2m_l2_hit",
+            "score": 0.21067984529859674
+        },
+        {
+            "adjacent_score": 0.21067984529859674,
+            "feature": "de_dis_dispatch_token_stalls0.sc_agu_dispatch_stall",
+            "score": 0.18391067985167897
+        },
+        {
+            "adjacent_score": 0.18391067985167897,
+            "feature": "l2_wcb_req.wcb_write",
+            "score": 0.17850584587892726
+        },
+        {
+            "adjacent_score": 0.17850584587892726,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_miss",
+            "score": 0.17691352249802605
+        },
+        {
+            "adjacent_score": 0.17691352249802605,
+            "feature": "fpu_pipe_assignment.total1",
+            "score": 0.17552605826921885
+        },
+        {
+            "adjacent_score": 0.17552605826921885,
+            "feature": "ls_hw_pf_dc_fill.ls_mabresp_lcl_dram",
+            "score": 0.1585361257812825
+        },
+        {
+            "adjacent_score": 0.1585361257812825,
             "feature": "de_dis_dispatch_token_stalls1.fp_reg_file_rsrc_stall",
-            "score": 0.0
+            "score": 0.05889702223999316
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "de_dis_dispatch_token_stalls1.fp_sch_rsrc_stall",
-            "score": 0.0
+            "adjacent_score": 0.05889702223999316,
+            "feature": "bp_l1_tlb_miss_l2_tlb_miss.if2m",
+            "score": 0.05468845209798845
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "ls_locks.bus_lock",
-            "score": 0.0
+            "adjacent_score": 0.05468845209798845,
+            "feature": "fp_disp_faults.ymm_spill_fault",
+            "score": 0.05312981430637631
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "amd_iommu_0/mem_pass_pretrans/",
-            "score": 0.0
+            "adjacent_score": 0.05312981430637631,
+            "feature": "ls_sw_pf_dc_fill.ls_mabresp_lcl_dram",
+            "score": 0.05240893096008814
         },
         {
-            "adjacent_score": 0.0,
+            "adjacent_score": 0.05240893096008814,
+            "feature": "amd_iommu_0/tlb_inv/",
+            "score": 0.05050444106762142
+        },
+        {
+            "adjacent_score": 0.05050444106762142,
             "feature": "emulation-faults",
-            "score": 0.0
+            "score": 0.048754313545954275
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "ls_smi_rx",
-            "score": 0.0
+            "adjacent_score": 0.048754313545954275,
+            "feature": "bp_dyn_ind_pred",
+            "score": 0.04803521589474791
         },
         {
-            "adjacent_score": 0.0,
-            "feature": "amd_iommu_0/mem_pass_untrans/",
+            "adjacent_score": 0.04803521589474791,
+            "feature": "ls_sw_pf_dc_fill.ls_mabresp_rmt_cache",
+            "score": 0.03993698225480191
+        },
+        {
+            "adjacent_score": 0.03993698225480191,
+            "feature": "dummy",
+            "score": 0.032052591516734674
+        },
+        {
+            "adjacent_score": 0.032052591516734674,
+            "feature": "ls_refills_from_sys.ls_mabresp_rmt_dram",
+            "score": 0.03098159622585439
+        },
+        {
+            "adjacent_score": 0.03098159622585439,
+            "feature": "cgroup-switches",
+            "score": 0.03083840288760209
+        },
+        {
+            "adjacent_score": 0.03083840288760209,
+            "feature": "amd_iommu_0/mem_dte_mis/",
+            "score": 0.028869232822166024
+        },
+        {
+            "adjacent_score": 0.028869232822166024,
+            "feature": "amd_iommu_0/int_dte_hit/",
+            "score": 0.027824668422814502
+        },
+        {
+            "adjacent_score": 0.027824668422814502,
+            "feature": "context-switches",
+            "score": 0.025808089505550136
+        },
+        {
+            "adjacent_score": 0.025808089505550136,
+            "feature": "de_dis_dispatch_token_stalls1.fp_sch_rsrc_stall",
+            "score": 0.025210526516600718
+        },
+        {
+            "adjacent_score": 0.025210526516600718,
+            "feature": "ls_ret_cpuid",
+            "score": 0.02444286414779029
+        },
+        {
+            "adjacent_score": 0.02444286414779029,
+            "feature": "amd_iommu_0/page_tbl_read_tot/",
+            "score": 0.024404081853798276
+        },
+        {
+            "adjacent_score": 0.024404081853798276,
+            "feature": "amd_iommu_0/cmd_processed_inv/",
+            "score": 0.02423857492849746
+        },
+        {
+            "adjacent_score": 0.02423857492849746,
+            "feature": "l2_request_g2.smc_inval",
+            "score": 0.024100195879524167
+        },
+        {
+            "adjacent_score": 0.024100195879524167,
+            "feature": "amd_iommu_0/mem_iommu_tlb_pte_hit/",
+            "score": 0.023966260359145064
+        },
+        {
+            "adjacent_score": 0.023966260359145064,
+            "feature": "l2_request_g2.bus_locks_responses",
+            "score": 0.021635033351658617
+        },
+        {
+            "adjacent_score": 0.021635033351658617,
+            "feature": "amd_iommu_0/page_tbl_read_gst/",
+            "score": 0.018425629721709136
+        },
+        {
+            "adjacent_score": 0.018425629721709136,
+            "feature": "ls_hw_pf_dc_fill.ls_mabresp_rmt_cache",
+            "score": 0.01814105095942553
+        },
+        {
+            "adjacent_score": 0.01814105095942553,
+            "feature": "ls_ret_cl_flush",
+            "score": 0.016237315947717157
+        },
+        {
+            "adjacent_score": 0.016237315947717157,
+            "feature": "fp_ret_sse_avx_ops.mac_flops",
+            "score": 0.015072156915727719
+        },
+        {
+            "adjacent_score": 0.015072156915727719,
+            "feature": "l2_request_g2.ls_rd_sized",
+            "score": 0.014932187539281161
+        },
+        {
+            "adjacent_score": 0.014932187539281161,
+            "feature": "amd_iommu_0/smi_recv/",
+            "score": 0.014658820772795567
+        },
+        {
+            "adjacent_score": 0.014658820772795567,
+            "feature": "l2_request_g2.bus_locks_originator",
+            "score": 0.013205996508531825
+        },
+        {
+            "adjacent_score": 0.013205996508531825,
+            "feature": "amd_iommu_0/int_dte_mis/",
+            "score": 0.012608425123897815
+        },
+        {
+            "adjacent_score": 0.012608425123897815,
+            "feature": "all_tlbs_flushed",
+            "score": 0.012520199302614499
+        },
+        {
+            "adjacent_score": 0.012520199302614499,
+            "feature": "fp_ret_sse_avx_ops.mult_flops",
+            "score": 0.01164361096766342
+        },
+        {
+            "adjacent_score": 0.01164361096766342,
+            "feature": "ls_sw_pf_dc_fill.ls_mabresp_lcl_l2",
+            "score": 0.011642478488808283
+        },
+        {
+            "adjacent_score": 0.011642478488808283,
+            "feature": "ls_sw_pf_dc_fill.ls_mabresp_rmt_dram",
+            "score": 0.009777917801419012
+        },
+        {
+            "adjacent_score": 0.009777917801419012,
+            "feature": "ls_pref_instr_disp.prefetch_nta",
+            "score": 0.009682958700309996
+        },
+        {
+            "adjacent_score": 0.009682958700309996,
+            "feature": "ex_ret_cond_misp",
+            "score": 0.007738239560082016
+        },
+        {
+            "adjacent_score": 0.007738239560082016,
+            "feature": "ls_hw_pf_dc_fill.ls_mabresp_rmt_dram",
+            "score": 0.007630523563096903
+        },
+        {
+            "adjacent_score": 0.007630523563096903,
+            "feature": "amd_iommu_0/mem_pass_excl/",
+            "score": 0.006509475377523666
+        },
+        {
+            "adjacent_score": 0.006509475377523666,
+            "feature": "l2_request_g1.prefetch_l2_cmd",
+            "score": 0.005856231319240068
+        },
+        {
+            "adjacent_score": 0.005856231319240068,
+            "feature": "cpu-migrations",
+            "score": 0.005461208337448342
+        },
+        {
+            "adjacent_score": 0.005461208337448342,
+            "feature": "amd_iommu_0/vapic_int_non_guest/",
+            "score": 0.00529594709705794
+        },
+        {
+            "adjacent_score": 0.00529594709705794,
+            "feature": "amd_iommu_0/mem_target_abort/",
+            "score": 0.004500126105995816
+        },
+        {
+            "adjacent_score": 0.004500126105995816,
+            "feature": "amd_iommu_0/mem_pass_pretrans/",
+            "score": 0.004021569814728787
+        },
+        {
+            "adjacent_score": 0.004021569814728787,
+            "feature": "l2_request_g2.ic_rd_sized_nc",
+            "score": 0.003684026855731215
+        },
+        {
+            "adjacent_score": 0.003684026855731215,
+            "feature": "ls_refills_from_sys.ls_mabresp_rmt_cache",
+            "score": 0.002762785479158314
+        },
+        {
+            "adjacent_score": 0.002762785479158314,
+            "feature": "ls_tlb_flush",
+            "score": 0.0021743135996263874
+        },
+        {
+            "adjacent_score": 0.0021743135996263874,
+            "feature": "fp_ret_sse_avx_ops.add_sub_flops",
+            "score": 0.002023466552669495
+        },
+        {
+            "adjacent_score": 0.002023466552669495,
+            "feature": "amd_iommu_0/mem_iommu_tlb_pde_hit/",
+            "score": 0.0016687253055103213
+        },
+        {
+            "adjacent_score": 0.0016687253055103213,
+            "feature": "ls_sw_pf_dc_fill.ls_mabresp_lcl_cache",
+            "score": 0.0007679255264791962
+        },
+        {
+            "adjacent_score": 0.0007679255264791962,
+            "feature": "fp_num_mov_elim_scal_op.sse_mov_ops_elim",
+            "score": 0.00044062672952271953
+        },
+        {
+            "adjacent_score": 0.00044062672952271953,
+            "feature": "alignment-faults",
             "score": 0.0
         },
         {
@@ -1237,57 +1087,7 @@
         },
         {
             "adjacent_score": 0.0,
-            "feature": "ex_tagged_ibs_ops.ibs_tagged_ops_ret",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "l2_request_g1.prefetch_l2_cmd",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "ic_cache_fill_l2",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "bp_l1_tlb_fetch_hit.if1g",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "l2_request_g2.bus_locks_originator",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "fp_retired_ser_ops.sse_bot_ret",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "fp_retired_ser_ops.x87_ctrl_ret",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "ls_sw_pf_dc_fill.ls_mabresp_rmt_cache",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "ex_ret_cond_misp",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "ls_hw_pf_dc_fill.ls_mabresp_rmt_cache",
-            "score": 0.0
-        },
-        {
-            "adjacent_score": 0.0,
-            "feature": "bpf-output",
+            "feature": "amd_iommu_0/mem_pass_untrans/",
             "score": 0.0
         },
         {
@@ -1299,218 +1099,377 @@
             "adjacent_score": 0.0,
             "feature": "ls_l1_d_tlb_miss.tlb_reload_1g_l2_hit",
             "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_hit",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/mem_dte_hit/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/mem_iommu_tlb_pte_mis/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_locks.bus_lock",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_ret_sse_avx_ops.div_flops",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "msr/aperf/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_misal_accesses",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/smi_blk/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_pref_instr_disp.prefetch",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/mem_iommu_tlb_pde_mis/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_num_mov_elim_scal_op.optimized",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_smi_rx",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_st_commit_cancel2.st_commit_cancel_wcb_full",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/vapic_int_guest/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "bpf-output",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "l2_wcb_req.zero_byte_store",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ex_tagged_ibs_ops.ibs_count_rollover",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_retired_ser_ops.sse_bot_ret",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ex_tagged_ibs_ops.ibs_tagged_ops",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ex_tagged_ibs_ops.ibs_tagged_ops_ret",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "bp_l1_tlb_fetch_hit.if1g",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "msr/irperf/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_ret_sse_avx_ops.all",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "bp_l1_tlb_miss_l2_tlb_miss.if1g",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "l2_cache_req_stat.ic_fill_hit_x",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "power/energy-pkg/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/cmd_processed/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "duration_time",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "l2_request_g2.ic_rd_sized",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "l2_wcb_req.cl_zero",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/ign_rd_wr_mmio_1ff8h/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "msr/mperf/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "msr/tsc/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "l2_wcb_req.wcb_close",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "ls_l1_d_tlb_miss.tlb_reload_1g_l2_miss",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_retired_ser_ops.x87_bot_ret",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "amd_iommu_0/mem_trans_total/",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_num_mov_elim_scal_op.opt_potential",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fpu_pipe_assignment.total0",
+            "score": 0.0
+        },
+        {
+            "adjacent_score": 0.0,
+            "feature": "fp_num_mov_elim_scal_op.sse_mov_ops",
+            "score": 0.0
         }
     ],
     "selected_features": [
-        "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss",
-        "ls_dispatch.ld_st_dispatch",
-        "ls_pref_instr_disp.prefetch_w",
-        "de_dis_dispatch_token_stalls0.alsq2_token_stall",
-        "bp_l1_tlb_miss_l2_tlb_miss.if4k",
-        "de_dis_dispatch_token_stalls0.alu_token_stall",
-        "L1-dcache-prefetches",
-        "amd_iommu_0/vapic_int_non_guest/",
-        "ls_pref_instr_disp",
-        "de_dis_dispatch_token_stalls1.store_queue_token_stall",
-        "all_dc_accesses",
-        "ic_fetch_stall.ic_stall_back_pressure",
-        "l2_request_g1.cacheable_ic_read",
-        "de_dis_dispatch_token_stalls1.int_phy_reg_file_token_stall",
-        "fp_ret_sse_avx_ops.add_sub_flops",
-        "ls_int_taken",
-        "fp_disp_faults.xmm_fill_fault",
-        "ex_ret_instr",
-        "fpu_pipe_assignment.total1",
-        "ls_inef_sw_pref.data_pipe_sw_pf_dc_hit",
-        "ex_ret_brn_resync",
-        "l2_cache_req_stat.ls_rd_blk_cs",
-        "bp_l1_tlb_fetch_hit",
-        "bp_l1_tlb_miss_l2_tlb_miss",
-        "sse_avx_stalls",
-        "fpu_pipe_assignment.total0",
-        "fp_disp_faults.ymm_fill_fault",
-        "cpu-migrations",
+        "bp_l2_btb_correct",
+        "ex_ret_brn_far",
+        "l2_request_g1.group2",
         "l2_cache_req_stat.ic_fill_hit_s",
-        "ls_locks.spec_lock_hi_spec",
-        "ls_sw_pf_dc_fill.ls_mabresp_lcl_cache",
-        "branch-load-misses",
-        "ex_ret_near_ret_mispred",
-        "L1-icache-loads",
-        "bp_l1_tlb_fetch_hit.if2m",
-        "L1-dcache-load-misses",
-        "ic_fw32",
-        "stalled-cycles-backend",
-        "l2_wcb_req.wcb_write",
-        "l2_itlb_misses",
-        "L1-icache-load-misses",
-        "msr/tsc/",
-        "ls_tablewalker.ic_type0",
-        "cache-misses",
-        "cgroup-switches",
-        "fpu_pipe_assignment.total",
-        "amd_iommu_0/mem_iommu_tlb_pte_hit/",
-        "de_dis_dispatch_token_stalls0.sc_agu_dispatch_stall",
-        "msr/irperf/",
-        "ls_sw_pf_dc_fill.ls_mabresp_lcl_l2",
-        "fp_num_mov_elim_scal_op.sse_mov_ops_elim",
-        "ls_dispatch.store_dispatch",
-        "ls_mab_alloc.dc_prefetcher",
-        "l2_cache_hits_from_ic_misses",
-        "ic_fetch_stall.ic_stall_any",
-        "fpu_pipe_assignment.total3",
-        "branch-instructions",
-        "l2_cache_req_stat.ls_rd_blk_x",
-        "l2_pf_miss_l2_hit_l3",
-        "l2_cache_accesses_from_dc_misses",
-        "amd_iommu_0/mem_iommu_tlb_pde_mis/",
-        "l2_cache_hits_from_l2_hwpf",
-        "cpu-cycles",
-        "minor-faults",
-        "system_time",
-        "l2_cache_req_stat.ls_rd_blk_l_hit_s",
-        "ls_locks.non_spec_lock",
-        "fp_retired_ser_ops.x87_bot_ret",
-        "l2_cache_req_stat.ic_fill_miss",
-        "l2_request_g1.ls_rd_blk_c_s",
-        "l2_request_g1.rd_blk_x",
-        "power/energy-pkg/",
-        "l2_cache_misses_from_dc_misses",
-        "ex_div_busy",
-        "ex_ret_brn_tkn",
-        "amd_iommu_0/vapic_int_guest/",
-        "ex_ret_brn_misp",
-        "branch-misses",
-        "l2_request_g1.l2_hw_pf",
-        "ex_ret_cops",
-        "fpu_pipe_assignment.total2",
-        "ex_div_count",
-        "ls_hw_pf_dc_fill.ls_mabresp_lcl_l2",
-        "bp_l1_btb_correct",
-        "ls_hw_pf_dc_fill.ls_mabresp_lcl_cache",
-        "ls_stlf",
-        "user_time",
-        "ls_dc_accesses",
-        "de_dis_dispatch_token_stalls1.fp_misc_rsrc_stall",
-        "l2_wcb_req.wcb_close",
-        "iTLB-load-misses",
-        "ex_ret_mmx_fp_instr.sse_instr",
-        "de_dis_dispatch_token_stalls0.agsq_token_stall",
-        "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+        "ls_refills_from_sys.ls_mabresp_lcl_cache",
         "stalled-cycles-frontend",
-        "dTLB-loads",
-        "fp_disp_faults.ymm_spill_fault",
-        "ic_fw32_miss",
-        "ic_oc_mode_switch.ic_oc_mode_switch",
-        "iTLB-loads",
-        "l2_fill_pending.l2_fill_busy",
-        "de_dis_dispatch_token_stalls0.alsq1_token_stall",
-        "l2_request_g1.change_to_x",
-        "cpu-clock",
-        "major-faults",
-        "bp_l1_tlb_fetch_hit.if4k",
+        "l2_pf_hit_l2",
+        "l2_cache_req_stat.ic_dc_miss_in_l2",
+        "ex_ret_brn_tkn",
+        "l2_request_g1.rd_blk_x",
+        "ex_ret_brn",
+        "all_dc_accesses",
+        "fp_retired_ser_ops.x87_ctrl_ret",
+        "ls_dispatch.store_dispatch",
         "ex_ret_brn_tkn_misp",
-        "amd_iommu_0/mem_dte_hit/",
+        "ls_locks.non_spec_lock",
+        "bp_l1_tlb_miss_l2_tlb_miss",
+        "bp_snp_re_sync",
+        "ls_pref_instr_disp.prefetch_w",
+        "l2_cache_req_stat.ls_rd_blk_x",
+        "ls_l1_d_tlb_miss.tlb_reload_4k_l2_miss",
+        "ic_fetch_stall.ic_stall_any",
+        "de_dis_dispatch_token_stalls1.fp_misc_rsrc_stall",
+        "ic_cache_inval.fill_invalidated",
+        "de_dis_dispatch_token_stalls0.sc_agu_dispatch_stall",
+        "L1-dcache-prefetches",
+        "ls_int_taken",
+        "l2_pf_miss_l2_hit_l3",
+        "ic_fetch_stall.ic_stall_back_pressure",
+        "ls_refills_from_sys.ls_mabresp_lcl_l2",
+        "ic_oc_mode_switch.oc_ic_mode_switch",
+        "de_dis_dispatch_token_stalls0.retire_token_stall",
+        "ls_bad_status2.stli_other",
+        "fp_disp_faults.ymm_spill_fault",
+        "ls_tablewalker.dc_type1",
+        "ic_cache_fill_l2",
+        "ls_inef_sw_pref.mab_mch_cnt",
+        "l2_request_g2.ls_rd_sized_nc",
+        "dTLB-loads",
+        "stalled-cycles-backend",
+        "ls_hw_pf_dc_fill.ls_mabresp_lcl_l2",
+        "fpu_pipe_assignment.total",
+        "ls_tablewalker.dside",
+        "de_dis_dispatch_token_stalls0.agsq_token_stall",
+        "bp_de_redirect",
+        "ls_tablewalker.ic_type1",
+        "fpu_pipe_assignment.total2",
+        "ls_rdtsc",
+        "ls_inef_sw_pref.data_pipe_sw_pf_dc_hit",
+        "branch-load-misses",
+        "de_dis_dispatch_token_stalls0.alu_token_stall",
+        "ic_fetch_stall.ic_stall_dq_empty",
+        "de_dis_uops_from_decoder.decoder_dispatched",
+        "ls_dispatch.ld_dispatch",
+        "l2_cache_accesses_from_ic_misses",
+        "branch-misses",
+        "ls_locks.spec_lock_lo_spec",
+        "l2_cache_hits_from_ic_misses",
+        "l2_wcb_req.wcb_write",
+        "bp_l1_tlb_fetch_hit",
+        "ls_dc_accesses",
+        "ls_dispatch.ld_st_dispatch",
+        "ex_ret_brn_misp",
+        "l2_itlb_misses",
+        "de_dis_dispatch_token_stalls1.int_phy_reg_file_token_stall",
+        "branch-loads",
+        "ex_div_count",
+        "ls_locks.spec_lock_hi_spec",
+        "ls_l1_d_tlb_miss.all",
+        "instructions",
+        "task-clock",
+        "l2_cache_req_stat.ls_rd_blk_cs",
+        "l2_pf_miss_l2_l3",
+        "l2_request_g1.rd_blk_l",
+        "ls_tablewalker.dc_type0",
+        "branch-instructions",
+        "l2_cache_req_stat.ls_rd_blk_l_hit_x",
+        "fp_retired_ser_ops.sse_ctrl_ret",
+        "l2_cache_accesses_from_dc_misses",
+        "ex_ret_instr",
         "ls_mab_alloc.loads",
         "l2_dtlb_misses",
-        "l2_cache_accesses_from_ic_misses",
-        "ls_tablewalker.dc_type1",
+        "l2_request_g1.all_no_prefetch",
         "ic_cache_fill_sys",
+        "major-faults",
+        "l2_request_g1.cacheable_ic_read",
+        "ls_stlf",
+        "de_dis_uops_from_decoder",
+        "l2_cache_req_stat.ls_rd_blk_l_hit_s",
+        "cache-misses",
         "cache-references",
-        "L1-dcache-loads",
-        "ls_refills_from_sys.ls_mabresp_lcl_l2",
-        "de_dis_uops_from_decoder.decoder_dispatched",
-        "ls_bad_status2.stli_other",
-        "ic_oc_mode_switch.oc_ic_mode_switch",
-        "bp_l1_tlb_miss_l2_tlb_miss.if2m",
-        "amd_iommu_0/mem_trans_total/",
-        "fp_retired_ser_ops.sse_ctrl_ret",
-        "ex_ret_near_ret",
-        "fp_ret_sse_avx_ops.mult_flops",
-        "ls_tablewalker.dc_type0",
-        "branch-loads",
-        "l2_request_g2.group1",
-        "instructions",
-        "l2_request_g1.group2",
-        "amd_iommu_0/page_tbl_read_nst/",
-        "l2_cache_req_stat.ic_fill_hit_x",
-        "task-clock",
-        "amd_iommu_0/int_dte_hit/",
-        "ls_not_halted_cyc",
-        "ls_locks.spec_lock_lo_spec",
-        "duration_time",
-        "msr/aperf/",
-        "l2_cache_req_stat.ls_rd_blk_l_hit_x",
-        "l2_pf_hit_l2",
-        "ls_pref_instr_disp.prefetch",
-        "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
-        "de_dis_dispatch_token_stalls1.int_sched_misc_token_stall",
-        "l2_cache_misses_from_ic_miss",
-        "alignment-faults",
-        "ic_cache_inval.fill_invalidated",
-        "page-faults",
-        "de_dis_uops_from_decoder.opcache_dispatched",
-        "ls_inef_sw_pref.mab_mch_cnt",
-        "amd_iommu_0/mem_iommu_tlb_pte_mis/",
-        "ls_tablewalker.iside",
+        "l2_cache_misses_from_dc_misses",
         "l2_cache_req_stat.ic_dc_hit_in_l2",
-        "context-switches",
-        "ex_ret_brn_far",
-        "ex_ret_brn",
-        "ic_fetch_stall.ic_stall_dq_empty",
-        "ex_ret_mmx_fp_instr.x87_instr",
-        "amd_iommu_0/mem_dte_mis/",
-        "l2_request_g1.rd_blk_l",
-        "ic_cache_fill_l2",
-        "ex_ret_cond",
-        "ic_cache_inval.l2_invalidating_probe",
-        "msr/mperf/",
-        "fp_num_mov_elim_scal_op.opt_potential",
-        "ls_refills_from_sys.ls_mabresp_lcl_cache",
-        "fp_num_mov_elim_scal_op.sse_mov_ops",
+        "ls_hw_pf_dc_fill.ls_mabresp_lcl_cache",
+        "de_dis_dispatch_token_stalls1.int_sched_misc_token_stall",
+        "ls_l1_d_tlb_miss.tlb_reload_2m_l2_miss",
+        "L1-dcache-load-misses",
+        "ex_ret_near_ret_mispred",
+        "ls_tablewalker.iside",
+        "ic_fw32",
+        "ls_l1_d_tlb_miss.tlb_reload_2m_l2_hit",
+        "ls_refills_from_sys.ls_mabresp_lcl_dram",
+        "ex_ret_mmx_fp_instr.sse_instr",
+        "de_dis_dispatch_token_stalls0.alsq3_0_token_stall",
+        "l2_cache_req_stat.ic_access_in_l2",
+        "l2_cache_req_stat.ic_fill_miss",
+        "l2_cache_misses_from_ic_miss",
+        "ex_ret_brn_resync",
         "l2_latency.l2_cycles_waiting_on_fills",
         "ls_mab_alloc.stores",
-        "bp_l2_btb_correct",
-        "all_tlbs_flushed",
-        "l1_dtlb_misses",
-        "ls_ret_cpuid",
-        "ls_l1_d_tlb_miss.all",
-        "ls_l1_d_tlb_miss.tlb_reload_2m_l2_hit",
-        "l2_request_g1.all_no_prefetch",
-        "bp_dyn_ind_pred",
-        "ex_ret_fus_brnch_inst",
-        "l2_cache_req_stat.ls_rd_blk_c",
-        "ls_tablewalker.dside",
-        "l2_request_g2.ls_rd_sized_nc",
-        "fp_ret_sse_avx_ops.all",
-        "ex_ret_brn_ind_misp",
-        "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_miss",
-        "ls_rdtsc",
-        "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_hit",
-        "bp_tlb_rel",
-        "de_dis_uops_from_decoder",
-        "l2_pf_miss_l2_l3",
-        "fp_retired_ser_ops.x87_ctrl_ret",
-        "fp_num_mov_elim_scal_op.optimized",
-        "de_dis_uop_queue_empty_di0",
-        "uops_dispatched",
-        "ls_sw_pf_dc_fill.ls_mabresp_lcl_dram",
-        "fp_disp_faults.x87_fill_fault",
-        "de_dis_dispatch_token_stalls1.taken_branch_buffer_rsrc_stall",
-        "dTLB-load-misses",
-        "amd_iommu_0/cmd_processed/",
-        "bp_snp_re_sync",
-        "bp_l1_tlb_miss_l2_hit",
-        "l2_cache_hits_from_dc_misses",
-        "l2_request_g2.smc_inval",
-        "bp_de_redirect",
-        "l2_cache_req_stat.ic_access_in_l2",
-        "de_dis_dispatch_token_stalls0.alsq3_0_token_stall",
-        "ls_refills_from_sys.ls_mabresp_lcl_dram",
-        "ls_dispatch.ld_dispatch",
-        "ls_misal_accesses",
-        "ls_l1_d_tlb_miss.tlb_reload_2m_l2_miss",
+        "ls_tablewalker.ic_type0",
         "ls_hw_pf_dc_fill.ls_mabresp_lcl_dram",
-        "l2_cache_req_stat.ic_dc_miss_in_l2",
-        "ls_tablewalker.ic_type1"
+        "ls_mab_alloc.dc_prefetcher",
+        "ls_l1_d_tlb_miss.tlb_reload_4k_l2_hit",
+        "L1-icache-loads",
+        "l2_request_g1.ls_rd_blk_c_s",
+        "l1_dtlb_misses",
+        "page-faults",
+        "fpu_pipe_assignment.total3",
+        "dTLB-load-misses",
+        "ex_ret_mmx_fp_instr.x87_instr",
+        "l2_request_g2.group1",
+        "ic_oc_mode_switch.ic_oc_mode_switch",
+        "l2_request_g1.l2_hw_pf",
+        "ls_l1_d_tlb_miss.tlb_reload_coalesced_page_miss",
+        "de_dis_uops_from_decoder.opcache_dispatched",
+        "iTLB-loads",
+        "ex_div_busy",
+        "cpu-clock",
+        "uops_dispatched",
+        "ic_fw32_miss",
+        "cpu-cycles",
+        "iTLB-load-misses",
+        "bp_tlb_rel",
+        "l2_cache_req_stat.ls_rd_blk_c",
+        "ex_ret_fus_brnch_inst",
+        "ls_not_halted_cyc",
+        "l2_request_g1.change_to_x",
+        "bp_l1_tlb_fetch_hit.if2m",
+        "de_dis_dispatch_token_stalls1.store_queue_token_stall",
+        "de_dis_dispatch_token_stalls1.taken_branch_buffer_rsrc_stall",
+        "l2_cache_req_stat.ic_fill_hit_x",
+        "l2_fill_pending.l2_fill_busy",
+        "fp_disp_faults.ymm_fill_fault",
+        "l2_cache_hits_from_l2_hwpf",
+        "de_dis_dispatch_token_stalls1.load_queue_token_stall",
+        "sse_avx_stalls",
+        "fpu_pipe_assignment.total1",
+        "de_dis_dispatch_token_stalls0.alsq1_token_stall",
+        "bp_l1_tlb_miss_l2_tlb_miss.if4k",
+        "fp_disp_faults.x87_fill_fault",
+        "bp_l1_tlb_miss_l2_hit",
+        "fp_disp_faults.xmm_fill_fault",
+        "de_dis_dispatch_token_stalls0.alsq2_token_stall",
+        "user_time",
+        "bp_l1_btb_correct",
+        "ex_ret_near_ret",
+        "de_dis_uop_queue_empty_di0",
+        "L1-icache-load-misses",
+        "L1-dcache-loads",
+        "bp_l1_tlb_fetch_hit.if4k",
+        "ls_pref_instr_disp",
+        "ex_ret_brn_ind_misp",
+        "system_time",
+        "l2_cache_hits_from_dc_misses",
+        "ex_ret_cond",
+        "minor-faults",
+        "ic_cache_inval.l2_invalidating_probe",
+        "ex_ret_cops"
     ]
 }

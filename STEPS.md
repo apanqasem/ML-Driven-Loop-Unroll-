@@ -1,36 +1,44 @@
-# Intel/Neuro-Vectorizer Dataset Processing
+# Detailed Analysis of Intel/Neuro-Vectorizer Dataset
 
 ## Introduction
 
-This process involves the use of the Intel/Neuro-Vectorizer training data dataset, and generating a new dataset by varying parameters such as unroll factors, OpenMP threads, and clang opt combinations. 
+This project aims to perform a detailed analysis of the Intel/Neuro-Vectorizer training data set. By creating a new dataset with varied parameters, we aim to analyze the performance and execution time of the C files under different conditions.
 
-## Dataset Creation
+## Dataset Preparation
 
-* Initial dataset: 8000 C files.
-* New dataset parameters:
-  * Unroll factors: 1 to 32.
-  * OpenMP threads: 1, 2, 4, 8, 16, 32.
-  * Clang opt combinations: SROA, Aggressive Instcombine, DCE, Reg2Mem & Mem2Reg.
+### Initial Dataset
+The initial dataset consists of 8000 C files provided by Intel/Neuro-Vectorizer training data. 
 
-## Processing Time Calculation
+### Parameter Variations
+To create a new dataset, we introduced variations in the following parameters:
+- Unroll factors ranging from 1 to 32
+- OpenMP threads at 1, 2, 4, 8, 16, and 32
+- Clang optimization combinations of SROA (Scalar Replacement of Aggregates), Aggressive Instcombine, DCE (Dead Code Elimination), Reg2Mem, and Mem2Reg. We used all 2^5=32 different combinations of these optimizations.
 
-Given the average runtime per C file is 10 seconds, the total time required for the complete process can be calculated as follows:
+## Time and Space Complexity
 
-`8000 files * 32 unroll factors * 6 OpenMP threads * 32 opt combinations * 10 seconds = 491,520,000 seconds`
+### Processing Time
+Given that each C file takes an average of 10 seconds to run, we can calculate the total processing time as follows:
 
-## Space Complexity Calculation
+    8000 files * 32 unroll factors * 6 OpenMP threads * 32 opt combinations * 10 seconds/file = 491,520,000 seconds
 
-Given the size of each file is 4KB, the total space required for the new dataset is:
+### Space Complexity
+Each file in the dataset is approximately 4KB in size. Hence, the total space required for the new dataset can be calculated as:
 
-`8000 files * 32 unroll factors * 6 OpenMP threads * 32 opt combinations * 4KB = 196,608,000 KB`
+    8000 files * 32 unroll factors * 6 OpenMP threads * 32 opt combinations * 4KB/file = 196,608,000 KB (Approximately ~183 TB)
 
-## Code Modifications
+## Code Modifications and Performance Measurement
 
-* All C files were modified to have similar function names to measure specific function runtime using 'Perforator'.
-* The number of times each function runs was set to 1032 in the macro.
+In order to analyze the performance of specific functions, we made modifications to the C files:
+- Standardized function names across all files to measure specific function runtime using the tool 'Perforator'.
+- Modified the macros to ensure each function was executed 1032 times.
 
-## Performance Analysis
+## Performance Analysis and Regression Techniques
 
-* Performance events were collected for a random selection of 500 files.
-* Regression techniques and t-tests were applied to determine which events significantly impact execution time.
-* The final dataset was curated by eliminating null values and retaining only the performance events that significantly affected execution time.
+We conducted an in-depth performance analysis using the following steps:
+
+- Collected performance events for a randomly chosen subset of 500 files from the newly created dataset.
+- Applied regression techniques to these performance events to understand their impact on the execution time of the files.
+- Used t-tests to statistically determine the significance of these events on the execution time.
+
+The final curated dataset included performance events that showed a significant impact on execution time, discarding null or insignificant values. 

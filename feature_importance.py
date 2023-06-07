@@ -4,6 +4,9 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 from sklearn.feature_selection import mutual_info_regression
 import json
+import matplotlib
+matplotlib.use('Agg')
+
 
 # Load the dataset
 df = pd.read_csv('merged.csv')
@@ -26,7 +29,8 @@ plt.show()
 
 # Select the features with highest absolute correlation values
 corr_threshold = 0.5
-corr_features = corr[(corr.abs() > corr_threshold) & (corr != 1)].dropna(how='all', axis=1).columns.tolist()
+corr_features = corr[(corr.abs() > corr_threshold) & (
+    corr != 1)].dropna(how='all', axis=1).columns.tolist()
 
 # Compute the mutual information between features and target variable
 mi = mutual_info_regression(X, y)
@@ -57,10 +61,11 @@ for i in range(1, sorted_mi_df.shape[0]):
     curr_feature = sorted_mi_df.iloc[i]['Feature']
     curr_score = sorted_mi_df.iloc[i]['MI']
     prev_score = sorted_mi_df.iloc[i-1]['MI']
-    adjacent_scores.append({'feature': curr_feature, 'score': curr_score, 'adjacent_score': prev_score})
-    
+    adjacent_scores.append(
+        {'feature': curr_feature, 'score': curr_score, 'adjacent_score': prev_score})
+
 # Save adjacent scores and selected features as a sorted JSON file
-result = {'adjacent_scores': adjacent_scores, 'selected_features': selected_features}
+result = {'adjacent_scores': adjacent_scores,
+          'selected_features': selected_features}
 with open('result.json', 'w') as f:
     json.dump(result, f, sort_keys=True, indent=4)
-

@@ -20,7 +20,7 @@ for filename in os.listdir(json_dir_path):
         perf_events = list(counts.keys())
 
         # create a row for the data frame
-        row = {"filename": data["filename"], "execution_time": data["excecution_time"]}
+        row = {"filename": data["filename"], "execution_time": data["execution_time"]}
         for event in perf_events:
             row[event] = counts[event]
 

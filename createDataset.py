@@ -25,40 +25,45 @@ def add_pragma(input_file, output_dir, pragma_type):
         last_for_loop_line_number = for_loop_line_numbers[-1]
     else:
         last_for_loop_line_number = -1
-
     # Write a modified copy of the code to a new file for each number of threads or unroll factor
-    if pragma_type == 'clang':
-        pragma_factor_range = range(1, 33)
+    if pragma_type == 'all':
+        clang_pragma_factor_range = range(1, 33)
+        openmp_pragma_factor_range = [1, 2, 4, 8, 16, 32]
+        output_file_pattern = '{}-unroll{}-numOfThreads{}{}'
+    elif pragma_type == 'clang':
+        clang_pragma_factor_range = range(1, 33)
+        openmp_pragma_factor_range = []
         output_file_pattern = '{}-unroll{}{}'
     elif pragma_type == 'openmp':
-        pragma_factor_range = [1, 2, 4, 8, 16, 32]
+        clang_pragma_factor_range = []
+        openmp_pragma_factor_range = [1, 2, 4, 8, 16, 32]
         output_file_pattern = '{}-numOfThreads{}{}'
 
-    for pragma_factor in pragma_factor_range:
-        # Add the appropriate #pragma statement before the last for loop
-        new_lines = []
-        for i, line in enumerate(lines):
-            if i == last_for_loop_line_number:
-                if pragma_type == 'clang':
-                    new_lines.append('#pragma clang loop unroll_count({})'.format(pragma_factor))
-                elif pragma_type == 'openmp':
-                    new_lines.append('#pragma omp parallel for num_threads({})'.format(pragma_factor))
-            new_lines.append(line)
-        new_c_code = '\n'.join(new_lines)
+    for clang_pragma_factor in clang_pragma_factor_range:
+        for openmp_pragma_factor in openmp_pragma_factor_range:
+            # Add the appropriate #pragma statements before the last for loop
+            new_lines = []
+            for i, line in enumerate(lines):
+                if i == last_for_loop_line_number:
+                    if pragma_type == 'all' or pragma_type == 'openmp':
+                        new_lines.append('#pragma omp parallel for num_threads({})'.format(openmp_pragma_factor))
+                    if pragma_type == 'all' or pragma_type == 'clang':
+                        new_lines.append('#pragma clang loop unroll_count({})'.format(clang_pragma_factor))
+                new_lines.append(line)
+            new_c_code = '\n'.join(new_lines)
 
-        # Write the modified code to a new file in the output directory
-        file_name, file_extension = os.path.splitext(os.path.basename(input_file))
-        output_file_name = output_file_pattern.format(file_name, pragma_factor, file_extension)
-        output_file_path = os.path.join(output_dir, output_file_name)
-        with open(output_file_path, 'w') as f:
-            f.write(new_c_code)
-
+            # Write the modified code to a new file in the output directory
+            file_name, file_extension = os.path.splitext(os.path.basename(input_file))
+            output_file_name = output_file_pattern.format(file_name, clang_pragma_factor, openmp_pragma_factor, file_extension)
+            output_file_path = os.path.join(output_dir, output_file_name)
+            with open(output_file_path, 'w') as f:
+                f.write(new_c_code)
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description='Optimize C code with #pragma statements')
     parser.add_argument('-i', '--input_dir', type=str, default='data', help='Path to the input directory containing C code files')
     parser.add_argument('-o', '--output_dir', type=str, default='optimized_data', help='Path to the output directory to save modified C code files')
-    parser.add_argument('-p', '--pragma_type', type=str, choices=['clang', 'openmp'], default='clang', help='Type of #pragma statement to add')
+    parser.add_argument('-p', '--pragma_type', type=str, choices=['clang', 'openmp', 'all'], default='clang', help='Type of #pragma statement to add')
     args = parser.parse_args()
 
     # Create the output directory if it doesn't exist
